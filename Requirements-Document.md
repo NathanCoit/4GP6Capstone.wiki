@@ -1,4 +1,4 @@
-# Requirements Document (Rev \#)
+# UnderGods Requirements Document (Rev 0)
 
 Prepared by: *Team Name*
 
@@ -8,11 +8,15 @@ Team Member 2 - Student \#
 
 Team Member 3 - Student \#
 
+Team Member 4 - Student \#
+
+Team Member 5 - Student \#
+
 **Instructor**: Dr. Jacques Carette
 
 **Course**: Software Engineering 4GP6
 
-**Date**: DD-MM-YYYY
+**Date**: 13-10-2018
 
 ## The Purpose of the Project
 
@@ -20,41 +24,71 @@ Team Member 3 - Student \#
 
 - Why are you making this game?
 
+The Game, "UnderGods", is being created as a capstone project for the 4GP6 capstone course at McMaster University. UnderGods will be created by The Mushroom Gods, a team consisting of the authors of this document, listed above. Completion of a capstone course is a requirement for graduation.
+
 ### Goals
 
 - What do you want to get out of this? What do you want your audience to get out of this? etc.
 
+This capstone project is an opportunity for the team to use the skills that have been gained throughout their University education to create a impressive demonstration of what has been learned, highlighting their creative and technical skills. 
+
 
 ## Stakeholders
 
-- Players, Dev Team, Instructor, Judges, etc.
-- What is their stake in this?
+Players, Dev Team, Instructor, Judges, etc.  
+What is their stake in this?  
+
+- Dr. Jacques Carette  
+Dr. Carette is the professor for the capstone course this project is being created for and will be grading the final product.
+
+- Sasha (That's her name right?)  
+Sasha is the teaching assistant for the capstone course mentioned above and will be giving feedback and assistance through the academic year.
+
+- The Mushroom Gods  
+The Mushroom Gods is the team responsible for the design and development of the proposed project. The project will be graded as a capstone project for the team members.
+
+- Students taking SFWR ENG 4GP6B  
+The other students taking the capstone course will need to submit bug reports for the project at some later point in the semester.
+
 
 
 ## Mandated Constraints
 
-- Constraints that are imposed on you by external forces (ex. Dr. Carette)
+Constraints that are imposed on you by external forces (ex. Dr. Carette)  
+- Can't come up with any, tbh. Someone else plzz.
 
 ### Solution Constraints
 
-- Game engine, etc.
+Game engine, etc.  
+- The project must be created using the Unity Game engine.
 
 ### Implementation Environment of the Current System
 
-- OS, input, etc. constraints
+OS, input, etc. constraints  
+- The project must be made to run on a computer running the Windows 10 OS.
+- Input devices required must be commonly available, such as mouse and keyboard or a USB controller. More unusal control devices (such as VR headsets) are not to be used.
 
 ### Partner or Collaborative Applications
 
-- Constraints imposed by third party Applications you are using
+Constraints imposed by third party Applications you are using  
+#### Unity
+- The computers being used to develop this project must meet the minimum requirements for the Unity 3D and must adhere to any addition constraints that this software imposes.
 
 ### Off-the-Shelf Software
 
-- Third party Software Applications you must use
+Third party Software Applications you must use  
+#### Unity
+- Unity must be used to create the project. No other game engine or library may be used.
+#### Stuff to draw stuff we plan on using (Maya? Inkscape? Aseprite?)
 
 ### Schedule Constraints
 
+- A fully featured 'Version 0' of the project must be ready by a yet unspecified date in December, 2018.
+- The project must be completed by a yet unspecified date in April, 2019.
+
 ### Budget Constraints
 
+- A rough asset budget of $50 has been assigned to this project. If the entire development team agrees, this budget may be extended.
 
 ## Naming Conventions and Terminology
 - Abbreviations and specific (game/dev-related) terminology
@@ -64,14 +98,17 @@ Team Member 3 - Student \#
 - Ex. Assumptions about game genre, controller support on OS, etc.
 
 ### Relevant Facts
+- This game will only be playable with a mouse and keyboard. Controllers will not be supported.
+- The project should function on both Windows 10 and Mac OS, but the Windows 10 version is being prioritized. Mac OS support is merely a coincidence, as the Unity engine allows projects to be built for either Windows or Mac Operating Systems. 
 
 ### Assumptions
-
+- It is assumed that the player of this game has experience using a computer and at least some experience playing 4X and strategy video games.
 
 ## The Scope of the Work
 
 ### Existing Inspirations
-- Games that inspired this one.
+Games that inspired this one.  
+This game is inspired by the likes of Civilization, various 4X games and combat-strategy games (such as Hearthstone and Fire Emblem).
 
 ### Context of the Work
 - Motivating factors to keep in mind during development 

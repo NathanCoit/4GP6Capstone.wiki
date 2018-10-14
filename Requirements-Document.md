@@ -88,7 +88,7 @@ Third party Software Applications you must use
 
 ### Budget Constraints
 
-- A rough asset budget of $50 has been assigned to this project. If the entire development team agrees, this budget may be extended.
+- A rough asset budget of $50 has been assigned to this project for assets, for example. If the entire development team agrees, this budget may be extended.
 
 ## Naming Conventions and Terminology
 - Abbreviations and specific (game/dev-related) terminology

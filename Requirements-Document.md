@@ -92,7 +92,7 @@ Third party Software Applications you must use
 
 ## Naming Conventions and Terminology
 - Abbreviations and specific (game/dev-related) terminology
-
+- 4X: a genre of strategy-based video game. It abbreviates eXplore, eXpand, eXploit, and eXterminate.
 
 ## Relevant Facts and Assumptions
 - Ex. Assumptions about game genre, controller support on OS, etc.

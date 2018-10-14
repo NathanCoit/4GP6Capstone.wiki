@@ -128,12 +128,12 @@ What is expected of you, this game, etc.?
 ### Product Boundary
 Project boundaries identify what should be included in the project as well as what should not be included.  
 - The project will include two gameplay modes; management mode and combat mode.
-#### Build Mode
-- In build mode, the player will able to view the world and interact will the villages that are in their control. The player will also be able to build additional buildings in their villages and choose to construct unique units.
+#### Management Mode
+- In management mode, the player will able to view the world and interact will the villages that are in their control. The player will also be able to build additional buildings in their villages, choose to construct unique units or combine worshipers into stronger units.
 - The player can also move their units in management mode. Moving a combat unit such that it meets an enemies combat unit or village will result in combat, changing the game to Combat Mode.
 
 #### Combat Mode
-
+- In combat mode the player will be presented with a view of the small area where combat will take place. The players and the enemies units will be arranged on a grid, with the players god and the enemies god displayed above. The player and the enemy will take turn moving each of their units. Moving one unit onto another will result in those units fighting 
 
 
 ### Product Use Case (PUC) Table

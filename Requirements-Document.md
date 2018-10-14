@@ -93,6 +93,12 @@ Third party Software Applications you must use
 ## Naming Conventions and Terminology
 - Abbreviations and specific (game/dev-related) terminology
 - 4X: a genre of strategy-based video game. It abbreviates eXplore, eXpand, eXploit, and eXterminate.
+- God: A deity of a specific object or concept. These gods exist in their distinct tiers, ranging from least to most powerful. The player will take the role of one of the least powerful gods.
+- Worshiper: A person who worships a specific god. If that god is the player, the worshiper is under the players control and can be used in combat or to construct buildings.
+- Unit: A single worshiper, a group of worshipers or a god specific unit. Units can engage in combat with other units.
+- Unique Unit: A unit that can only be constructed by one specific god. These units have a unique appearance and a niche use. 
+- Village: A place where worshipers live. A village is associated with a specific god. All worshipers in that village worship that god.
+- Gameplay Mode: A certain perspective that the player is viewing the game from. A gameplay mode provides gameplay options relevant to what the player is currently trying to do in the game.
 
 ## Relevant Facts and Assumptions
 - Ex. Assumptions about game genre, controller support on OS, etc.
@@ -111,14 +117,24 @@ Games that inspired this one.
 This game is inspired by the likes of Civilization, various 4X games and combat-strategy games (such as Hearthstone and Fire Emblem).
 
 ### Context of the Work
-- Motivating factors to keep in mind during development 
-- What is expected of you, this game, etc.?
+Motivating factors to keep in mind during development 
+What is expected of you, this game, etc.?  
+- This project will be graded for the 4GP6 capstone course.
+- Development after the final grade has been assigned is not necessary.
 
 
 ## The Scope of the Product
 
 ### Product Boundary
-- Project boundaries identify what should be included in the project as well as what should not be included. 
+Project boundaries identify what should be included in the project as well as what should not be included.  
+- The project will include two gameplay modes; management mode and combat mode.
+#### Build Mode
+- In build mode, the player will able to view the world and interact will the villages that are in their control. The player will also be able to build additional buildings in their villages and choose to construct unique units.
+- The player can also move their units in management mode. Moving a combat unit such that it meets an enemies combat unit or village will result in combat, changing the game to Combat Mode.
+
+#### Combat Mode
+
+
 
 ### Product Use Case (PUC) Table
 | PUC | PUC Name | Actor(s) | Input/Output |

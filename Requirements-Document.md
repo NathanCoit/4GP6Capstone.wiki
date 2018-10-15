@@ -166,6 +166,14 @@ Description, Rationale, Fit Criterion, and Priority.
 ### Core Mechanics
 - Functional reqs related to the core mechanics of your game
 
+| ID : CM-1 | Type : 1  |
+| :----: | ---------------- |
+| **Related PUC: 1** | **Originator:** Elijah |
+| Description: | Here |
+| Rationale | Here |
+| Fit Criterion | Here |
+
+
 #### Primary Gameplay Mode
 - FRs related to the main game mode
 - Don't forget game progression/win conditions/etc (link to high-concept if possible)

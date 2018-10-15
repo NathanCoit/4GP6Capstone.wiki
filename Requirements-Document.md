@@ -152,7 +152,7 @@ Project boundaries identify what should be included in the project as well as wh
 |Outcome| The camera has been moved to the new position selected by the player. | 
 
 | PUC No. 2 | Event: Create Building |
-|:--------------:| ------------------------------ |
+|---------| ---------------------- |
 |Trigger| The player has opened build menu and selected building type. |
 |Preconditions| The player is in control of their god in the game world.|
 |Procedure| 1. Determine if player has the resources to build the building. <br> 2. Determine where player is choosing to build building and if it is valid. |

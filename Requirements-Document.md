@@ -143,6 +143,13 @@ Project boundaries identify what should be included in the project as well as wh
 
 ### Individual Product Use Cases
 - Give each use case number, name, trigger condition, preconditions, procedure, and outcome.
+|  PUC No. 1 | Event: Move Camera |
+|:---:| --------------------- |
+|Trigger| The player indicates which direction they would like to move. |
+|Preconditions| The player is in control of their god in the game world and the map exists to explore. |
+|Procedure| 1. Get the direction of movement.  2. Continue to move camera until no further player input. |
+|Outcome| The camera has been moved to the new position selected by the player. | 
+
 
 
 ## Functional Requirements

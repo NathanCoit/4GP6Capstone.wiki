@@ -148,8 +148,7 @@ Project boundaries identify what should be included in the project as well as wh
 |:---------:| ------------------ |
 |Trigger| The player indicates which direction they would like to move. |
 |Preconditions| The player is in control of their god in the game world and the map exists to explore. |
-|Procedure| 1. Get the direction of movement.
-2. Continue to move camera until no further player input. |
+|Procedure| 1. Get the direction of movement. <br> 2. Continue to move camera until no further player input. |
 |Outcome| The camera has been moved to the new position selected by the player. | 
 
 

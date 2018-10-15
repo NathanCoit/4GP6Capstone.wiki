@@ -167,7 +167,6 @@ Description, Rationale, Fit Criterion, and Priority.
 - Functional reqs related to the core mechanics of your game
 
 | ID : CM-1 | Type : 1  |
-| :----: | ---------------- |
 | **Related PUC: 1** | **Originator:** Elijah |
 | Description: | Here |
 | Rationale | Here |

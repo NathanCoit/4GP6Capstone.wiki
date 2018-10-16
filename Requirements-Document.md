@@ -128,12 +128,12 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 
 #### Management Mode
 - In management mode, the player will able to view the world and interact will the villages that are in their control. The player will also be able to build additional buildings in their villages, choose to construct unique units or combine worshippers into stronger units.
-- The player can also move their units in management mode. Moving a combat unit such that it meets an enemies combat unit or village will result in combat, changing the game to Combat Mode.
+- To initiate combat against an enemy god, they must select the opposing village and declare war upon them.
 
 #### Combat Mode
 - In combat mode the player will be presented with a view of the small area where combat will take place. The players and the enemy’s units will be arranged on a grid, with the players god and the enemies god displayed above. The player and the enemy will take turn moving each of their units. Moving one unit onto another will result in those units fighting. Units will receive HP damage based on the opposing units damage stat. If this results in a unit HP reaching 0, the unit is dead and removed from the battlefield.
-- The battle ends when all of either the player or the enemy’s units are dead, or when the player or the enemy chooses to retreat. Retreating results the living units surviving and a morale loss proportional to the units lost.
-- The player or the enemy can also choose to have their god enter the battlefield at any time. Gods are very effective in combat, but will not return if killed. If the player’s god dies, the game is reset to the last checkpoint. If the player defeats the enemy’s god, the player takes control of all that god’s villages and worshippers and that god is considered defeated.
+- The battle ends when all of either the player's or the enemy’s units are dead, or when the player chooses to retreat. Retreating results in the living units surviving and a morale loss proportional to the units lost.
+- The player or the enemy can also choose to have their god enter the battlefield at any time. Gods are very effective in combat, but will not return if killed. If the player’s god dies, the game is reset to the last tier checkpoint. If the player defeats the enemy god, the player takes control of all that god’s villages and worshippers.
 
 
 ### Product Use Case (PUC) Table (Management Mode)

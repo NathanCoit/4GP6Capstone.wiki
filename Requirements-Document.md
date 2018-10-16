@@ -888,7 +888,7 @@ There are no training requirements for this project as it is affiliated with com
 
 ## Waiting Room
 
-Specific assets for each warrior unit.
+Specific assets for each worshipper unit. Each unit should be, ideally, distinctive and unique. You should be able to immediately recognize a different unit however it has been put into the waiting room for now until the group finds they have an appropriate amount of time to devote to unique assets.
 
 The ability to save the game.
 

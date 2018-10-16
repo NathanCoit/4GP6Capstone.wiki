@@ -858,7 +858,7 @@ There are no security requirements in regards to this project.
 ## Project Schedule
 
 | Deliverable | Due Date |
-| :----: | :---------------- : |
+| :----: | :----------------: |
 | First Demo | October 23 2018 |
 | V&V | October 30 2018 |
 | Art & Design | November 6 2018 |

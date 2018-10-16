@@ -765,7 +765,7 @@ This project does not have any scalability and extensibility requirements concer
 
 ### Longevity Requirements
 
-| ID : LR-1 | Type : Non-functional Requirements (Longevity) |
+| ID : LOR-1 | Type : Non-functional Requirements (Longevity) |
 | :----: | ---------------- |
 | **Related PUC:**  N/A | **Originator:** Elijah |
 | **Description:** | The game must have a total play time of at least 15 minutes. |

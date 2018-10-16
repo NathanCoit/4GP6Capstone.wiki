@@ -903,4 +903,7 @@ The ability to save the game.
 * Using free unity assets that fit our art style. This will help decrease amount of time spent creating assets and allow more time to be given to the core mechanics of the game. 
 
 
+***
+The requirements document has taken into account the sales demo feedback.
+
 

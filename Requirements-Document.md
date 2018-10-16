@@ -48,6 +48,12 @@ The Mushroom Gods is the team responsible for the design and development of the 
 - Students taking SFWR ENG 4GP6B  
 The other students taking the capstone course will need to submit bug reports for the project at some later point in the semester.
 
+- Players  
+The people playing the game hold a stake on the project. The development must always take into account what the players want and their enjoyment. In terms of target audience, UnderGods is developed for players looking for a fantastical difficult challenge where they need to balance resources and upgrades. Players need to develop their own strategy and playstyle when it comes to defeating opposing gods and progressing through the game.
+
+- Judges  
+There will be judges who will be taking a close look at the project at the end of the year. They will have control over a non-trivial portion of the final grade. Not only academically, they are potential employers and thus the project should be as impressive and unique as possible.
+
 ## Mandated Constraints
 
 ### Solution Constraints
@@ -656,7 +662,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 #### Visual 
 | Asset Type | Number Required | Rationale |
 |------------|----------------:|-----------|
-| 2D Sprites | Unknown | The plan is to use 2D sprites on a 3D map. It is unsure how many sprites will be needed at this point. |
+| 2D Sprites | Unknown | The plan is to use 2D sprites on a 3D map. It is unsure how many sprites will be needed at this point. Each god should be immediately identifiable from each other purely based off their visuals. Even the worshippers are unique and have their own sprites and models. |
 
 ## Usability and Humanity Requirements
 

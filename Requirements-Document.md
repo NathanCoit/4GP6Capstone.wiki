@@ -36,10 +36,10 @@ This project is also a fantastic opportunity for the audience to experience the 
 - Dr. Jacques Carette  
 Dr. Carette is the professor for the capstone course this project is being created for and will be grading the final product.
 
-- Sasha Soraine
+- Sasha Soraine  
 Sasha is the teaching assistant for the capstone course mentioned above and will be giving feedback and assistance through the academic year.
 
-- McMaster University
+- McMaster University  
 McMaster has creative rights to anything created as a student.
 
 - The Mushroom Gods  
@@ -52,12 +52,12 @@ The other students taking the capstone course will need to submit bug reports fo
 
 ### Solution Constraints
 
-Any constraints set by Dr. Carette regarding the project. Currently those are that the project must be created using the Unity Game engine and that the game must have 15 minutes of play time.
+Any constraints set by Dr. Carette regarding the project. Currently those are that the project must be created using the Unity Game engine and that the game must have at least 15 minutes of play time.
 
 ### Implementation Environment of the Current System
 
 * The project must be made to run on a computer running the Windows 10 OS.
-* Input devices required must be commonly available, such as mouse and keyboard or a USB controller. More unusual control devices (such as VR headsets) are not to be used.
+* Input devices required must be commonly available, such as mouse and keyboard or a USB controller. Unusual control devices (such as VR headsets) are not to be used.
 
 ### Partner or Collaborative Applications
 
@@ -83,20 +83,20 @@ Any constraints set by Dr. Carette regarding the project. Currently those are th
 
 ## Naming Conventions and Terminology
 - 4X: a genre of strategy-based video game. It abbreviates eXplore, eXpand, eXploit, and eXterminate.
+- Attack Timer: The timer that keeps track of how long the player has been in management mode. If a set time has elapsed, an enemy god will challenge the player.
+- Combat Mode (CM): Refers to the gameplay mode associated with fighting an enemy god.
+- Faith: The resource required to perform Godly abilities.
+- Health Points (HP): A numerical representation of a units life. When HP reaches 0, the unit is dead.
+- Gameplay Mode: A certain perspective that the player is viewing the game from. A gameplay mode provides gameplay options relevant to what the player is currently trying to do in the game.
 - God: A deity of a specific object or concept. These gods exist in their distinct tiers, ranging from least to most powerful. The player will take the role of one of the least powerful gods.
-- Worshiper: A person who worships a specific god. If that god is the player, the worshipper is under the player’s control and can be used in combat or to construct buildings.
+- Management Mode (MM): Refers to the gameplay mode associated with managing villages and villages.
+- Materials: The currency required to construct and upgrade buildings.
+- Morale: A numerical representation of how happy a god’s worshippers are with their god which affects the units effectiveness in battle.
+- Pause menu: A menu that contains options such as Settings, Continue, Save, End Game.
 - Unit: A certain number of worshippers or a god specific unit. Units can engage in combat with other units.
 - Unique Unit: A unit that can only be constructed by one specific god. These units have a unique appearance and a niche use.
 - Village: A place where worshippers live. A village is associated with a specific god. All worshippers in that village worship that god.
-- Morale: A numerical representation of how happy a god’s worshippers are with their god which affects the units effectiveness in battle.
-- Health Points (HP): A numerical representation of a units life. When HP reaches 0, the unit is dead.
-- Gameplay Mode: A certain perspective that the player is viewing the game from. A gameplay mode provides gameplay options relevant to what the player is currently trying to do in the game.
-- Management Mode (MM): Refers to the gameplay mode associated with managing villages and villages.
-- Combat Mode (CM): Refers to the gameplay mode associated with fighting an enemy god.
-- Pause menu: A menu that contains options such as Settings, Continue, Save, End Game.
-- Faith: The resource required to perform Godly abilities.
-- Materials: The currency required to construct and upgrade buildings.
-- Attack Timer: The timer that keeps track of how long the player has been in management mode. If a set time has elapsed, an enemy god will challenge the player.
+- Worshiper: A person who worships a specific god. If that god is the player, the worshipper is under the player’s control and can be used in combat or to construct buildings.
 
 ## Relevant Facts and Assumptions
 

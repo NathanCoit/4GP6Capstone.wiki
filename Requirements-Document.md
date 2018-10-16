@@ -858,13 +858,14 @@ There are no security requirements in regards to this project.
 ## Project Schedule
 
 | Deliverable | Due Date |
-| :----: | :---------------- :|
+| :----: | :---------------- : |
 | First Demo | October 23 2018 |
-| V&V | October 30 2018* |
-| Art & Design | November 6 2018* |
-| Revision 0 | December 5 2018* |
-| Revision 1 | April 5 2018* |
-*Dates are tentative or unknown.
+| V&V | October 30 2018 |
+| Art & Design | November 6 2018 |
+| Revision 0 | December 5 2018 |
+| Revision 1 | April 5 2018 |
+
+Dates after the First Demo are tentative or unknown.
 
 ## Risks
 

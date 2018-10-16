@@ -22,13 +22,9 @@ Zack Palantzas - Student \#400016191
 
 ### Background
 
-- Why are you making this game?
-
 The Game, "UnderGods", is being created as a capstone project for the 4GP6 capstone course at McMaster University. UnderGods will be created by The Mushroom Gods, a team consisting of the authors of this document, listed above. Completion of a capstone course is a requirement for graduation however the goal is also to learn and enjoy the process of creating a video game from start to finish.
 
 ### Goals
-
-- What do you want to get out of this? What do you want your audience to get out of this? etc.
 
 This capstone project is an opportunity for the team to use the skills that have been gained throughout their university education to create a impressive demonstration of what has been learned, highlighting their creative and technical skills. The hope is to gain an even better understanding of the game design process as well to participate in creating something that is loved by all members of the group. 
 
@@ -36,9 +32,6 @@ This project is also a fantastic opportunity for the audience to experience the 
 
  
 ## Stakeholders
-
-Players, Dev Team, Instructor, Judges, etc.  
-What is their stake in this?  
 
 - Dr. Jacques Carette  
 Dr. Carette is the professor for the capstone course this project is being created for and will be grading the final product.
@@ -57,33 +50,27 @@ The other students taking the capstone course will need to submit bug reports fo
 
 ## Mandated Constraints
 
-Constraints that are imposed on you by external forces (ex. Dr. Carette)  
-- Can't come up with any, tbh. Someone else plzz.
-- That’s cause this is the heading for all other constraints so this doesn’t need anything under it
-
 ### Solution Constraints
 
-Game engine, etc.  
-- The project must be created using the Unity Game engine.
+Any constraints set by Dr. Carette regarding the project. Currently those are that the project must be created using the Unity Game engine and that the game must have 15 minutes of play time.
 
 ### Implementation Environment of the Current System
 
-OS, input, etc. constraints  
-- The project must be made to run on a computer running the Windows 10 OS.
-- Input devices required must be commonly available, such as mouse and keyboard or a USB controller. More unusual control devices (such as VR headsets) are not to be used.
+* The project must be made to run on a computer running the Windows 10 OS.
+* Input devices required must be commonly available, such as mouse and keyboard or a USB controller. More unusual control devices (such as VR headsets) are not to be used.
 
 ### Partner or Collaborative Applications
 
-Constraints imposed by third party Applications you are using  
 #### Unity
-- The computers being used to develop this project must meet the minimum requirements for the Unity 3D and must adhere to any addition constraints that this software imposes.
+
+* The computers being used to develop this project must meet the minimum requirements for the Unity 3D and must adhere to any addition constraints that this software imposes.
 
 ### Off-the-Shelf Software
 
-Third party Software Applications you must use  
+ 
 #### Unity
-- Unity must be used to create the project. No other game engine or library may be used.
-#### Stuff to draw stuff we plan on using (Maya? Inkscape? Aseprite?)
+
+* Unity must be used to create the project. No other game engine or library may be used.
 
 ### Schedule Constraints
 

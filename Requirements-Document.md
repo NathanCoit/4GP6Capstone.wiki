@@ -82,7 +82,6 @@ Any constraints set by Dr. Carette regarding the project. Currently those are th
 - A rough asset budget of $50 has been assigned to this project for assets, for example. If the entire development team agrees, this budget may be extended. There is no hard monetary constraint as it may not be necessary to spend this budget. However it is up to group discretion if they would like to purchase assets or other creative elements to enhance the project.
 
 ## Naming Conventions and Terminology
-- Abbreviations and specific (game/dev-related) terminology
 - 4X: a genre of strategy-based video game. It abbreviates eXplore, eXpand, eXploit, and eXterminate.
 - God: A deity of a specific object or concept. These gods exist in their distinct tiers, ranging from least to most powerful. The player will take the role of one of the least powerful gods.
 - Worshiper: A person who worships a specific god. If that god is the player, the worshipper is under the player’s control and can be used in combat or to construct buildings.
@@ -100,7 +99,6 @@ Any constraints set by Dr. Carette regarding the project. Currently those are th
 - Attack Timer: The timer that keeps track of how long the player has been in management mode. If a set time has elapsed, an enemy god will challenge the player.
 
 ## Relevant Facts and Assumptions
-- Ex. Assumptions about game genre, controller support on OS, etc.
 
 ### Relevant Facts
 - This game will only be playable with a mouse and keyboard. Controllers will not be supported.
@@ -112,7 +110,7 @@ Any constraints set by Dr. Carette regarding the project. Currently those are th
 ## The Scope of the Work
 
 ### Existing Inspirations
-Games that inspired this one.  
+
 This game is inspired by the likes of Civilization, various 4X games and combat-strategy games (such as Hearthstone and Fire Emblem).
 
 The out of combat gameplay mode (or simply, management mode) focuses more on managing the worshippers and the villages that they live in, much like Civilization. The player can decide how they want to manage each village under their control.
@@ -120,16 +118,14 @@ The out of combat gameplay mode (or simply, management mode) focuses more on man
 The in-combat gameplay mode (or simply, combat mode) pits two gods and their worshippers against each other. The style of combat is somewhat chess-like, similar to Fire Emblem. Additionally, the god fights alongside their worshippers in a hierarchical sense, similar to Hearthstone.
 
 ### Context of the Work
-Motivating factors to keep in mind during development
-What is expected of you, this game, etc.?  
 - This project will be graded for the 4GP6 capstone course.
 - Development after the final grade has been assigned is not necessary.
 
 ## The Scope of the Product
 
 ### Product Boundary
-Project boundaries identify what should be included in the project as well as what should not be included.  
 - The project will include two gameplay modes; management mode and combat mode.
+
 #### Management Mode
 - In management mode, the player will able to view the world and interact will the villages that are in their control. The player will also be able to build additional buildings in their villages, choose to construct unique units or combine worshippers into stronger units.
 - The player can also move their units in management mode. Moving a combat unit such that it meets an enemies combat unit or village will result in combat, changing the game to Combat Mode.
@@ -169,7 +165,6 @@ Project boundaries identify what should be included in the project as well as wh
 |19|Lose Battle|Player|Loss Screen(OUT)|
 
 ### Individual Product Use Cases
-- Give each use case number, name, trigger condition, preconditions, procedure, and outcome.
 
 | PUC No. 1 | Event: Move Camera |
 |:---:| --------------------- |
@@ -306,15 +301,9 @@ Project boundaries identify what should be included in the project as well as wh
 |**Outcome**| Returns player to respective checkpoint. |
 
 ## Functional Requirements
-- Each requirement should have an ID, related PUC, Originator (who came up with it?),
-Description, Rationale, Fit Criterion, and Priority.
-
 ### Core Mechanics
-- Functional reqs related to the core mechanics of your game
 
 #### Management Mode
-- FRs related to the main game mode
-- Don't forget game progression/win conditions/etc (link to high-concept if possible)
 
 | ID : MM-1 | Type : Functional |
 | :----: | ---------------- |
@@ -664,8 +653,10 @@ Description, Rationale, Fit Criterion, and Priority.
 |------------|----------------:|-----------|
 | Background music | 17 | We have 10 different villages in each game that will contain their own unique look, feel and therefore audio. However, as a whole each god/village (there are 12 total that have been designed) will have their own unique background music. An exploration type audio for when the player is in between cities. A battlefield audio and a menu/pause screen. An audio clip for when the player is victorious in battle and one for being defeated in battle, therefore we will have 17 different audio clips.  |
 
-#### Visual (Models, Sprites, Menu icons, etc.)
-???Not yet¿¿¿
+#### Visual 
+| Asset Type | Number Required | Rationale |
+|------------|----------------:|-----------|
+| 2D Sprites | Unknown | The plan is to use 2D sprites on a 3D map. It is unsure how many sprites will be needed at this point. |
 
 ## Usability and Humanity Requirements
 
@@ -893,7 +884,7 @@ There are no training requirements for this project as it is affiliated with com
 
 Specific assets for each warrior unit.
 
-The ability to save the game. (PUC-9)
+The ability to save the game.
 
 ## Ideas for Solutions
 

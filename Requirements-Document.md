@@ -439,6 +439,21 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | **Fit Criterion** | A Housing building is buildable. |
 | **Priority** | High |
 
+| ID : MM-17 | Type : Functional |
+| :----: | ---------------- |
+| **Related PUC:**  | **Originator:** Elijah/Nathan |
+| **Description:** | Upon coming back from a victory; resources, territory, buildings and abilities are calculated and taken from the enemy god as well as max morale being raised to its 100% max. |
+| **Rationale** | The player should be rewarded for winning and incentivized to keep fighting higher tier gods.|
+| **Fit Criterion** | Player gains resources, territory, buildings and an ability of the other god upon victory. |
+| **Priority** | High |
+
+| ID : MM-18 | Type : Functional |
+| :----: | ---------------- |
+| **Related PUC:**  | **Originator:** Elijah/Nathan |
+| **Description:** | Upon retreating from battle; the player should loses the units they lost in battle and their maximum morale should go down. |
+| **Rationale** | The player should be have consequences for retreating.|
+| **Fit Criterion** | Worshipper and morale are updated accordingly with the lost units and morale cap. |
+| **Priority** | High |
 
 #### Combat Mode
 
@@ -534,8 +549,8 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | :----: | ---------------- |
 | **Related PUC:** 19  | **Originator:** Nathan |
 | **Description:** | A player’s unit will be able to die in battle. |
-| **Rationale** | If the player’s unit drop below 0 health points, they will be considered dead. If the player’s god unit has no more hit points, the player will be reset to a tier checkpoint. |
-| **Fit Criterion** | If a unit runs out of health poins, it will die. If a player’s god unit runs out of health points, the player will be reset to the current tier checkpoint. |
+| **Rationale** | If the player’s unit drop below 0 health points, they will be considered dead. If the player’s god unit has no more hit points, the player will be reset to a their last save. |
+| **Fit Criterion** | If a unit runs out of health poins, it will die. If a player’s god unit runs out of health points, the player will be reset to their last save. |
 | **Priority** | Very high |
 
 | ID : CM-13 | Type : Functional |
@@ -612,9 +627,9 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : AR-1 | Type : Non-Functional (Appearance) |
 | :----: | ---------------- |
 | **Related PUC:** N/A  | **Originator:** Harri |
-| **Description:** | The game will use 2D sprites on a 3D terrain. |
+| **Description:** | The game will use 3D models on a 3D terrain. |
 | **Rationale** | The aesthetic is pleasing. |
-| **Fit Criterion** | The game will use 2D sprites on a 3D terrain. |
+| **Fit Criterion** | The game has 3D models on a 3D terrain. |
 | **Priority** | Medium |
 
 ### Style Requirements
@@ -638,7 +653,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : SR-3 | Type : Non-Functional (Style) |
 | :----: | ---------------- |
 | **Related PUC:** N/A  | **Originator:** Harri |
-| **Description:** | The UI of the game will clean and uncluttered. |
+| **Description:** | The UI of the game will be clean and uncluttered. |
 | **Rationale** | The player should not get lost in the UI. |
 | **Fit Criterion** | 80% of players will find the UI design to be simple and intuitive. |
 | **Priority** | Medium |
@@ -646,7 +661,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : SR-4 | Type : Non-Functional (Style) |
 | :----: | ---------------- |
 | **Related PUC:** N/A  | **Originator:** Harri |
-| **Description:** | Each god has their own unique personality as well as weapon of choice.. |
+| **Description:** | Each god has their own unique personality as well as weapon of choice. |
 | **Rationale** | Each god should be differentiable and charming in their own ways. |
 | **Fit Criterion** | Each god is unique. |
 | **Priority** | High |
@@ -662,7 +677,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 #### Visual 
 | Asset Type | Number Required | Rationale |
 |------------|----------------:|-----------|
-| 2D Sprites | Unknown | The plan is to use 2D sprites on a 3D map. It is unsure how many sprites will be needed at this point. Each god should be immediately identifiable from each other purely based off their visuals. Even the worshippers are unique and have their own sprites and models. |
+| 3D Models | Unknown | The plan is to use 3D models on a 3D map. It is unsure how many models will be needed at this point. Each god should be immediately identifiable from each other purely based off their visuals. Even the worshippers are unique and have their own models. |
 
 ## Usability and Humanity Requirements
 

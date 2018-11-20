@@ -476,7 +476,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : CM-03 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 14, 16  | **Originator:** Nathan |
-| **Description:** | A unit will be able to perform an action once per turn. |
+| **Description:** | A unit will be able to perform an **ATTACKING** action once per turn. |
 | **Rationale** | An action can consist of attacking another unit, providing a beneficial effect, applying a negative effect,  or moving. |
 | **Fit Criterion** | The unit will be able to perform one action each turn. |
 | **Priority** | Very high |
@@ -484,7 +484,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : CM-04 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 14  | **Originator:** Nathan |
-| **Description:** | A unit will be able to target another unit. |
+| **Description:** | A unit will be able to target **AN ENEMY** unit. |
 | **Rationale** | A unit can target an enemy unit or ally unit while performing an action. |
 | **Fit Criterion** | A unit is able to select another unit after selecting an action. |
 | **Priority** | Very high |
@@ -492,7 +492,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : CM-05 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 14  | **Originator:** Nathan |
-| **Description:** | A unit is able to move during their turn. |
+| **Description:** | A unit is able to move **AT MOST TWO TILES** during their turn. |
 | **Rationale** | On each unit’s turn, the unit is allowed to move around the battlefield. |
 | **Fit Criterion** | A unit is able to move from one place to another in battle. |
 | **Priority** | Very high |

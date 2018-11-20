@@ -239,12 +239,12 @@ Test Cases:
 * Can be upgraded
 * Can be moved
 
-MM - 17: Upon coming back from a victory; resources, territory, buildings and abilities are calculated and taken from the enemy god as well as max morale being raised to its 100% max.
+**MM - 17: Upon coming back from a victory; resources, territory, buildings and abilities are calculated and taken from the enemy god as well as max morale being raised to its 100% max.**
 
 Test Cases:
 * We added this requirement but did not have a chance to test it due to it being added to late into completing our V & V.
 
-MM - 18: Upon retreating from battle; the player should loses the units they lost in battle and their maximum morale should go down.
+**MM - 18: Upon retreating from battle; the player should loses the units they lost in battle and their maximum morale should go down.**
 
 Test Cases:
 * We added this requirement but did not have a chance to test it due to it being added to late into completing our V & V.

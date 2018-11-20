@@ -1,4 +1,4 @@
-BOLDED means this needs to be changed in req doc
+**BOLDED ** means this needs to be changed in req doc
 
 Combat Mode
 CM - 1 The player and enemy will each takes turns making actions.

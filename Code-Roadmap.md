@@ -1,9 +1,3 @@
-Will paste reqs 1 sec
-You got it doggo
-Why is he a doggo?
-Bork bork
-BÖRK BÖRK probably cut out descriptions/rationale/fit
-Oh nice yo
 #### Management Mode
 
 | ID : MM-1 | Type : Functional |

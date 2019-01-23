@@ -18,10 +18,6 @@ Management To Combat Transition | [#94](https://github.com/NathanCoit/4GP6Capsto
 **Category** | **Issues** 
 --- | ---
 Camera | [#61](https://github.com/NathanCoit/4GP6Capstone/issues/61), [#62](https://github.com/NathanCoit/4GP6Capstone/issues/62), [#68](https://github.com/NathanCoit/4GP6Capstone/issues/68),[#106](https://github.com/NathanCoit/4GP6Capstone/issues/106), [#161](https://github.com/NathanCoit/4GP6Capstone/issues/161), [#190](https://github.com/NathanCoit/4GP6Capstone/issues/190)
-User Interface | #111
-
-
-
 Menus | [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84), [#175](https://github.com/NathanCoit/4GP6Capstone/issues/175), [#187](https://github.com/NathanCoit/4GP6Capstone/issues/187), [#191](https://github.com/NathanCoit/4GP6Capstone/issues/191)
 Usability | [#63](https://github.com/NathanCoit/4GP6Capstone/issues/63), [#66](https://github.com/NathanCoit/4GP6Capstone/issues/66),[#95](https://github.com/NathanCoit/4GP6Capstone/issues/95), [#137](https://github.com/NathanCoit/4GP6Capstone/issues/137), [#143](https://github.com/NathanCoit/4GP6Capstone/issues/143), [#150](https://github.com/NathanCoit/4GP6Capstone/issues/150), [#158](https://github.com/NathanCoit/4GP6Capstone/issues/158), [#160](https://github.com/NathanCoit/4GP6Capstone/issues/160)
 Sound | [#74](https://github.com/NathanCoit/4GP6Capstone/issues/74)

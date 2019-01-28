@@ -148,6 +148,62 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 --- | ---
 [#94](https://github.com/NathanCoit/4GP6Capstone/issues/94) | This is probably an issue with confusion as the player must have an enemy village selected to start a battle. Adding a tutorial to the beginning of the game and tooltips should clear up this confusion.
 
+## Combat Mode
+### Camera
+**Issue** | **Plan/Response**
+--- | ---
+[#61](https://github.com/NathanCoit/4GP6Capstone/issues/61) | Very important suggestion. Locking the camera prevents getting lost in space and being unable to find the playing field. Setting a border at which the camera cannot pass will be simple enough.
+[#62](https://github.com/NathanCoit/4GP6Capstone/issues/62) | This was caused due to a the slightly differently angled camera that was altered just before pushing to be playtested and has affected many thing such as visibility of god unit. Addressing placement of units as well as changing UI out of worldspace will fix this.
+[#190](https://github.com/NathanCoit/4GP6Capstone/issues/190) | Duplicate of [#61](https://github.com/NathanCoit/4GP6Capstone/issues/61).
+
+### Menus
+**Issue** | **Plan/Response** 
+--- | ---
+[#68](https://github.com/NathanCoit/4GP6Capstone/issues/68) | Similar to [#62](https://github.com/NathanCoit/4GP6Capstone/issues/62) and will be addressed as such.
+[#84](https://github.com/NathanCoit/4GP6Capstone/issues/84) | We goofed a little here and aren’t closing the menu once after you deselect a unit nor are we restarting the menu/action navigation upon reselecting a unit. Will be an easy fix.
+[#106](https://github.com/NathanCoit/4GP6Capstone/issues/106) | Similar to [#62](https://github.com/NathanCoit/4GP6Capstone/issues/62) and will be addressed as such.
+[#161](https://github.com/NathanCoit/4GP6Capstone/issues/161) | Good suggestion that will push us to make a cleaner and more informative UI to avoid cluttering on the playing field. When we move the UI from worldspace to (what I guess would be called) screenspace, we will place things like unit’s health there
+[#175](https://github.com/NathanCoit/4GP6Capstone/issues/175) | Upon importing the models and creation of the tutorial, there should not be a need to have the god unit selected at the beginning of combat. Supplementary issue addressed in [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84).
+[#187](https://github.com/NathanCoit/4GP6Capstone/issues/187) | Similar to [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84) and will be addressed as such.
+[#191](https://github.com/NathanCoit/4GP6Capstone/issues/191) | Addressed in [#62](https://github.com/NathanCoit/4GP6Capstone/issues/62).
+
+### Usability
+**Issue** | **Plan/Response** 
+--- | ---
+[#63](https://github.com/NathanCoit/4GP6Capstone/issues/63) | Addressed in [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84).
+[#66](https://github.com/NathanCoit/4GP6Capstone/issues/66) | Excellent suggestion! An end-all button would also make testing significantly faster. Will be implemented as soon as the UI has been moved out of worldspace to avoid further floating UI elements.
+[#95](https://github.com/NathanCoit/4GP6Capstone/issues/95) | This is an issue with raytracing and what it considers to be the “unit” - there is inconsistency between considering the model the unit or the tile it is placed on as the unit. Ideally, clicking on either will suffice for selecting that unit/enemy.
+[#137](https://github.com/NathanCoit/4GP6Capstone/issues/137) | Somewhat will be addressed in a tutorial, but it’s a good idea to grey out actions that cannot be performed.
+[#143](https://github.com/NathanCoit/4GP6Capstone/issues/143) | Probably did not end the turn of the God unit. This confusion should be addressed similarly to [#175](https://github.com/NathanCoit/4GP6Capstone/issues/175).
+[#150](https://github.com/NathanCoit/4GP6Capstone/issues/150) | The option to surrender have not yet been implemented but is an intended feature.
+[#158](https://github.com/NathanCoit/4GP6Capstone/issues/158) | Partially addressed with a tutorial but a good suggestion to make UI consistent with management mode. Unlikely to be addressed first as core mechanics take precedence.
+[#160](https://github.com/NathanCoit/4GP6Capstone/issues/160) | Will be addressed with a tutorial to avoid so much confusion with game mechanics.
+
+### Sound
+**Issue** | **Plan/Response** 
+--- | ---
+[#74](https://github.com/NathanCoit/4GP6Capstone/issues/74) | Music cutting out may be an issue with the looping. Noted and will look into this as it should be a very easy fix.
+
+### Mechanics
+**Issue** | **Plan/Response** 
+--- | ---
+[#67](https://github.com/NathanCoit/4GP6Capstone/issues/67) | Similar to [#95](https://github.com/NathanCoit/4GP6Capstone/issues/95).
+[#69](https://github.com/NathanCoit/4GP6Capstone/issues/69) | Similar to [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84).
+[#75](https://github.com/NathanCoit/4GP6Capstone/issues/75) | Though we currently have different shades of colours to indicate whether they have used up their actions for that turn (light green means not yet acted, dark green means their turn has ended), this should be clearer once we import the unit models. As of right now, the plan is to have them have idle animations as they wait for their orders, then have their models be greyed over and no longer perform any idle animations to convey that their turn has ended.
+[#77](https://github.com/NathanCoit/4GP6Capstone/issues/77) | I honestly don’t know what to say to this LOL. As of right now, we aren’t sure why combat mode would reset after idling for three hours, but needing to spend three hours inside one battle seems so incredibly unlikely that we’re inclined to ignore this issue (at least for now).
+[#78](https://github.com/NathanCoit/4GP6Capstone/issues/78) | We’re inclined to ignore this suggestion as well since being unable to move diagonally and the exclusion of flanking bonuses are intended.
+[#79](https://github.com/NathanCoit/4GP6Capstone/issues/79) | Another excellent suggestion! Auto-ended a unit’s turn once they are unable to attack after expending their movement action is a great idea. This will smoothen out gameplay and make it more intuitive.
+[#102](https://github.com/NathanCoit/4GP6Capstone/issues/102) | Similarly addressed in [#95](https://github.com/NathanCoit/4GP6Capstone/issues/95).
+[#115](https://github.com/NathanCoit/4GP6Capstone/issues/115) | Having a cancel button seems a bit redundant but it doesn’t seem like such a small addition could hurt. The player may be unaware that clicking onto anything else will close the actions menu so a cancel button would be beneficial.
+[#124](https://github.com/NathanCoit/4GP6Capstone/issues/124) | Similarly addressed in [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84) and [#115](https://github.com/NathanCoit/4GP6Capstone/issues/115).
+[#130](https://github.com/NathanCoit/4GP6Capstone/issues/130) | Similar to [#150](https://github.com/NathanCoit/4GP6Capstone/issues/150).
+[#142](https://github.com/NathanCoit/4GP6Capstone/issues/142) | No description nor ways to reproduce this issue so we’re inclined to ignore it. As of right now, the player has the ability to attack enemy units so we’re unsure as to how this issue arose.
+[#146](https://github.com/NathanCoit/4GP6Capstone/issues/146) | Certain abilities have yet to be implemented and finishing up such core mechanics are at the top of our priority list. This will be addressed soon.
+[#155](https://github.com/NathanCoit/4GP6Capstone/issues/155) | There seems to be some wonky calculations going that need to be addressed. Since this is a part of core mechanics, this will also be addressed first.
+[#162](https://github.com/NathanCoit/4GP6Capstone/issues/162) | Similar to [#155](https://github.com/NathanCoit/4GP6Capstone/issues/155).
+[#183](https://github.com/NathanCoit/4GP6Capstone/issues/183) | We’re inclined to ignore this issue as being able to move through your own units is already possible.
+
+
 ## Main Menu
 ### God Naming
 **Issue** | **Plan/Response** 

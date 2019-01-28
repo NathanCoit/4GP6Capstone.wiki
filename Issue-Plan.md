@@ -171,7 +171,7 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 **Issue** | **Plan/Response** 
 --- | ---
 [#180](https://github.com/NathanCoit/4GP6Capstone/issues/180) | Main menu shown in testable game was a placeholder default menu to show off functionality. An actual Main Menu UI is being worked on at the moment that will replace the default Unity elements used.
-[#153](https://github.com/NathanCoit/4GP6Capstone/issues/153) | [#180](https://github.com/NathanCoit/4GP6Capstone/issues/180).
+[#153](https://github.com/NathanCoit/4GP6Capstone/issues/153) | Same as [#180](https://github.com/NathanCoit/4GP6Capstone/issues/180).
 
 ### Game Loading
 **Issue** | **Plan/Response** 

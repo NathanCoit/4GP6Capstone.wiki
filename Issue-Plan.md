@@ -58,5 +58,11 @@ Game Window | [#178](https://github.com/NathanCoit/4GP6Capstone/issues/178)
 [#179](https://github.com/NathanCoit/4GP6Capstone/issues/179) | Good suggestion. Not completely necessary to functionality but it will be added to waiting room as it is an ease of life improvement.
 
 ### Tier Rewards
-
-
+[#58](https://github.com/NathanCoit/4GP6Capstone/issues/58) | This wasn’t implemented at the time but is now. There was a simple issue with the Duck God where it didn’t have tier rewards defined so there was nothing to return when ‘V’ was pressed. We fixed it. 
+[#65](https://github.com/NathanCoit/4GP6Capstone/issues/65) | Pressing ‘V’ pauses the game and sends user to tier rewards menu but because the tier rewards menu didn’t open for the Duck God (see #58) then when ‘V’ was pressed the game paused but no rewards overlay was brought up. So when he tried to press ‘B’ the game was paused and therefore it seemed broken. 
+[#97](https://github.com/NathanCoit/4GP6Capstone/issues/97) | Different point of view but exact same cause as [#65](https://github.com/NathanCoit/4GP6Capstone/issues/65). It locks camera cause the game is paused and there is no menu to bring it up so it just appears as if camera locks up. 
+[#105](https://github.com/NathanCoit/4GP6Capstone/issues/105) | This is a completely intended functionality. We realize we need to add more of an explanation as to what this tier rewards screen is and how the user can actually use it. 
+[#138](https://github.com/NathanCoit/4GP6Capstone/issues/138) | The issue was likely not with the objectives but that the user clicked the ‘V’ key when playing as the Duck God which freezes the game.
+[#166](https://github.com/NathanCoit/4GP6Capstone/issues/166) | This issue has the same root cause as [#65](https://github.com/NathanCoit/4GP6Capstone/issues/65) and [#97](https://github.com/NathanCoit/4GP6Capstone/issues/97). The user was likely playing as the Duck God and hence V locked up the game. The user’s analysis of the issue is actually correct. There is a game state there but no screen comes up so it locks up all other controls until user exits it.
+[#173](https://github.com/NathanCoit/4GP6Capstone/issues/173) | This will be fixed as it is simply a display error. We plan to increase size of boxes as well as format text better within them.
+[#174](https://github.com/NathanCoit/4GP6Capstone/issues/174) | This is a good suggestion. We will definitely change the colour to help distinguish. However as far as the lines are concerned, we have played around with this and it is hard to add so we will add this to waiting room.

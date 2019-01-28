@@ -42,6 +42,10 @@ Game Window | [#178](https://github.com/NathanCoit/4GP6Capstone/issues/178)
 
 # Individual Issue Plans
 ## Management Mode
+### Building
 **Issue** | **Plan/Response** 
 --- | ---
 [#55](https://github.com/NathanCoit/4GP6Capstone/issues/55) | We are aware of this issue’s presence and originally this was the intended plan for the structures. However, after receiving feedback it seems as if it can be a cause for confusion and our plan is thus to change the implementation such that structures can only be built when they are fully contained within the border. 
+[#73](https://github.com/NathanCoit/4GP6Capstone/issues/73) | We plan to polish our UI so that the indications and options are much better as a whole. This is a good example of a UI feature we have yet to add that will help users’ understanding of the game. The plan is to add this and many other UI features later.
+[#104](https://github.com/NathanCoit/4GP6Capstone/issues/104) | This issue is caused due to presence of the issue described in [#55](https://github.com/NathanCoit/4GP6Capstone/issues/55). When we fix structures such that they can only be placed within your border than it will also fix this issue where you are able to impose on an enemies building area.
+

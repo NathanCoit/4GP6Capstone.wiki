@@ -306,6 +306,20 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 |**Procedure**| 1. Determine last completed tier checkpoint. <br> 2. Load assets from checkpoint save. <br> 3. Overwrite save file to last completed tier checkpoint. |
 |**Outcome**| Returns player to respective checkpoint. |
 
+| PUC No. 20 | Event: Player Explores |
+|:--------------:| ------------------------------ |
+|**Trigger**| Player moves god into unknown territory. |
+|**Preconditions**| The game is in management mode and the player desires to explore. |
+|**Procedure**| 1. Determine what player can and cannot see. <br> 2. Move players god into new territory. <br> 3. Make new territory able to be seen by player. |
+|**Outcome**| Player can see more of the map/territories. |
+
+| PUC No. 21 | Event: Player Finds Hidden Treasure |
+|:--------------:| ------------------------------ |
+|**Trigger**| Player finds treasure hidden on the map. |
+|**Preconditions**| The game is in management mode and the player has not yet found that treasure. |
+|**Procedure**| 1. Determine type of treasure found. <br> 2. Calculate resource/stats to add. |
+|**Outcome**| Player gains resources or god stats. |
+
 ## Functional Requirements
 ### Core Mechanics
 
@@ -426,9 +440,9 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : MM-15 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 2, 3, 4  | **Originator:** Zack |
-| **Description:** | The building type Mine generates materials over a period of unit time. |
+| **Description:** | The building type Mine generates materials over a period of unit time proportional to number of invested worshippers where these worshippers become miners and are deducted from the worshipper total. |
 | **Rationale** | Materials are used to build/upgrade buildings. Without a Mine, the player cannot build or upgrade buildings. |
-| **Fit Criterion** | A Mine is built |
+| **Fit Criterion** | A Mine is built and can be assigned worshippers. |
 | **Priority** | High |
 
 | ID : MM-16 | Type : Functional |
@@ -454,6 +468,30 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | **Rationale** | The player should be have consequences for retreating.|
 | **Fit Criterion** | Worshipper and morale are updated accordingly with the lost units and morale cap. |
 | **Priority** | High |
+
+| ID : MM-19 | Type : Functional |
+| :----: | ---------------- |
+| **Related PUC: 20**  | **Originator:** Elijah/Nathan |
+| **Description:** | Territories not owned by a player should not be visible to them unless explored by that player's god. |
+| **Rationale** | The player should have a motivation to explore and see what else exists on the map. |
+| **Fit Criterion** | The fog uncovers when the player's god moves into it. |
+| **Priority** | Medium |
+
+| ID : MM-20 | Type : Functional |
+| :----: | ---------------- |
+| **Related PUC: 20**  | **Originator:** Elijah/Nathan |
+| **Description:** | The player will have a controllable god model that they can move around to explore |
+| **Rationale** | The player needs a visual representation of their ability to explore. |
+| **Fit Criterion** | The god model moves when the user uses proper key binds. |
+| **Priority** | Medium |
+
+| ID : MM-21 | Type : Functional |
+| :----: | ---------------- |
+| **Related PUC: 21**  | **Originator:** Elijah/Nathan |
+| **Description:** | Treasures that increase resources or stats will be hidden throughout the map. |
+| **Rationale** | Incentivize exploration and time spent in management while incurring resources. |
+| **Fit Criterion** | The player finds a treasure and boosts resources/stats. |
+| **Priority** | Medium |
 
 #### Combat Mode
 
@@ -599,7 +637,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : MS-4 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 8  | **Originator:** Elijah |
-| **Description:** | The player must be able to save their game at any point however, there is only one active save slot. After each tier is completed, a checkpoint is created. |
+| **Description:** | The player must be able to save their game at any point during management mode. |
 | **Rationale** | This is to allow the user to leave the game whenever they need and come back to where they left off. |
 | **Fit Criterion** | A save file is successfully and correctly generated. |
 | **Priority** | Medium |
@@ -607,16 +645,16 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : MS-5 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 8  | **Originator:** Elijah |
-| **Description:** | If the god dies then the save slot must be reset to the tier checkpoint save. |
-| **Rationale** | This is to prevent the user from saving to avoid the penalty of death. |
-| **Fit Criterion** | The save file is overwritten with the tier checkpoint save. |
+| **Description:** | If the player dies then they will be given the option to load from an old save. |
+| **Rationale** | This is to let the user continue to play. |
+| **Fit Criterion** | The save file restores to state of last save before the player's death. |
 | **Priority** | Low |
 
 | ID : MS-6 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 8  | **Originator:** Harri |
 | **Description:** | The player must be able to continue their game from a previous save file. |
-| **Rationale** | The player is able to stop playing and continue at another time.. |
+| **Rationale** | The player is able to stop playing and continue at another time. |
 | **Fit Criterion** | The game loads to the same state as the save file. |
 | **Priority** | Medium |
 
@@ -686,7 +724,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : EU-1 | Type : Non-Functional (Ease of Use) |
 | :----: | ---------------- |
 | **Related PUC:** N/A | **Originator:** Harri |
-| **Description:** | The player should be able to control the game after a short amount of game time. |
+| **Description:** | The player should understand how to control the game after a short amount of game time. |
 | **Rationale** | The player shouldn’t be frustrated trying to learn how to control the game. |
 | **Fit Criterion** | 80% of players are able to quickly pick up how to play the game. |
 | **Priority** | Medium |
@@ -696,7 +734,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : PR-1 | Type : Non-Functional (Personalization) |
 | :----: | ---------------- |
 | **Related PUC:** 12 | **Originator:** Harri |
-| **Description:** | The player must have the ability to change certain game options. Options they can change include audio settings, video settings and keybinds. |
+| **Description:** | The player must have the ability to change certain game options. Options they can change include audio settings, video settings and key binds. |
 | **Rationale** | The player may have different needs and thus may need to change certain options to meet those needs. |
 | **Fit Criterion** | Options may be changed. |
 | **Priority** | Low |
@@ -747,7 +785,7 @@ There are no known accessibility requirements as of writing this document.
 | ID : SLR-3 | Type : Non-functional Requirements (Speed and Latency) |
 | :----: | ---------------- |
 | **Related PUC:** 18 | **Originator:** Zack |
-| **Description:** | A defeated gods worshippers and village will become the victorious players within 10 seconds |
+| **Description:** | A defeated gods worshippers and village will become the victorious players within 10 seconds. |
 | **Rationale** | Once a player defeats a rival god, they should not have to wait long to take over their village and their worshippers. |
 | **Fit Criterion** | The player becomes more powerful due to their victory. |
 | **Priority** | High |
@@ -775,7 +813,7 @@ There are no robustness or fault tolerance requirements as of the writing of thi
 | ID : CR-1 | Type : Non-functional Requirements (Capacity) |
 | :----: | ---------------- |
 | **Related PUC:** 2, 4 | **Originator:** Harri |
-| **Description:** | The system should be able to handle at least forty (40) buildings on one map.  |
+| **Description:** | The system should be able to handle at least two hundred (200) buildings on one map.  |
 | **Rationale** | Each of the ten villages should have four types of buildings. The system should not be experiencing noticeable lag. |
 | **Fit Criterion** | The system does not experience noticeable decrease in performance. |
 | **Priority** | Low |

@@ -232,3 +232,9 @@ The largest area prevalent throughout presented issues is the lack of visually p
 ## Combat Mode
 
 ## Global
+
+# Planned Features
+## Management Mode
+
+## Combat Mode
+## Global

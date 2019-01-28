@@ -66,3 +66,13 @@ Game Window | [#178](https://github.com/NathanCoit/4GP6Capstone/issues/178)
 [#166](https://github.com/NathanCoit/4GP6Capstone/issues/166) | This issue has the same root cause as [#65](https://github.com/NathanCoit/4GP6Capstone/issues/65) and [#97](https://github.com/NathanCoit/4GP6Capstone/issues/97). The user was likely playing as the Duck God and hence V locked up the game. The user’s analysis of the issue is actually correct. There is a game state there but no screen comes up so it locks up all other controls until user exits it.
 [#173](https://github.com/NathanCoit/4GP6Capstone/issues/173) | This will be fixed as it is simply a display error. We plan to increase size of boxes as well as format text better within them.
 [#174](https://github.com/NathanCoit/4GP6Capstone/issues/174) | This is a good suggestion. We will definitely change the colour to help distinguish. However as far as the lines are concerned, we have played around with this and it is hard to add so we will add this to waiting room.
+
+### HUD Button UI
+[#59](https://github.com/NathanCoit/4GP6Capstone/issues/59) | Current back button functionality in the HUD menu is not consistent. Adding a consistent back button into each HUD sub menu is a good suggestion and will be implemented.
+[#172](https://github.com/NathanCoit/4GP6Capstone/issues/172) | When the game is paused we plan to lock control of all other in-game functions. We missed this during first implementation but it will be added in the near future.
+
+### Combat to Management Transition
+[#64](https://github.com/NathanCoit/4GP6Capstone/issues/64) | We are aware of this issue and have fixed it. Whenever returning from battle it would make a new game if the user had not previously saved and loaded their game since starting. 
+[#83](https://github.com/NathanCoit/4GP6Capstone/issues/83) | Same as [#64](https://github.com/NathanCoit/4GP6Capstone/issues/64).
+[#101](https://github.com/NathanCoit/4GP6Capstone/issues/101) | Same root cause as [#64](https://github.com/NathanCoit/4GP6Capstone/issues/64) and [#83](https://github.com/NathanCoit/4GP6Capstone/issues/83).
+[#164](https://github.com/NathanCoit/4GP6Capstone/issues/164) | Same root cause as [#64](https://github.com/NathanCoit/4GP6Capstone/issues/64) (and [#83](https://github.com/NathanCoit/4GP6Capstone/issues/83)/[#101](https://github.com/NathanCoit/4GP6Capstone/issues/101))  where returning from battle wiped everything.

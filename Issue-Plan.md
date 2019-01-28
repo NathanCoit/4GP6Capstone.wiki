@@ -315,6 +315,11 @@ Another large group of issues or suggestions was due to misunderstandings of how
 We're going to prioritize fixing issues related to core gameplay first. These include finishing the implementation of god units and getting the unit configuration screen in. There is also an issue with the attack strength of units that we have been aware of for awhile and need to get fixed. We also want to get the UI fixed and closer to being finalized soon, as it will save us headaches down the road. Quality of life changes are important, but won't be immediately address, as many changes still need to happen before we start doing polishing work like that. The tutorial will be one of the final things we do, as the game needs to be very near its final state to create this.
 
 ## Global
+Issues categorized as ‘Global’ could be divided further into two main sections: options and tutorials. In terms of the options menu, people generally had gripes with the way it could be scrolled, the placement of certain buttons, the wording of certain buttons, navigation through menus feedback on cancelling or successfully changing settings and finally, but most importantly, the issue where changing settings while in-game did not save the changes. Hotkeys and the ability to change them also came up but that isn’t the biggest priority.
+
+In terms of tutorials, there is a dire need of them. At the moment, our game is incredibly confusing and unintuitive, leaving players lost as to what they can do and to what they are supposed to do. Though we believe tutorials should be of pretty high priority, we can’t allocate resources to creating one when all of the core mechanics of the game are not yet finalized, meaning the tutorials may end up being scrapped/changed unnecessarily. As such, we look to increase the priority on tutorials once we’ve settled on the main aspects of the game.
+
+Other, smaller (but still important) issues included locking mouse navigation within game window, including more sound feedback and consistent spacing/colouring in options menu.
 
 # Planned Features
 ## Management Mode

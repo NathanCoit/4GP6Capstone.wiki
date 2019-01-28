@@ -113,7 +113,10 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 [#186](https://github.com/NathanCoit/4GP6Capstone/issues/186) | This is a good suggestion for the current state of the game as distinguishing between enemy gods is currently difficult. The intended fix for this is to have each god with easily distinguishable buildings and have the territory for each god use a different texture/art style for their land. 
 [#188](https://github.com/NathanCoit/4GP6Capstone/issues/188) | May add a tooltip/popup on new game that zooming in and out is a feature. We feel that zooming with a scroll wheel is a fairly intuitive feature and is not required to play the game.
 [#119](https://github.com/NathanCoit/4GP6Capstone/issues/119) | The player has the ability to expand their territory by conquering other gods territory. This is intended to make the player have challenges when trying to expand instead of being able to freely expand as they wish.
-Pacing
+
+### Pacing
+**Issue** | **Plan/Response** 
+--- | ---
 [#86](https://github.com/NathanCoit/4GP6Capstone/issues/86) | We agree and we are working on balancing resource generation and toughness of other gods so that the game is good mix of action and strategy. 
 
 ### Camera & Map

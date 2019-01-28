@@ -126,3 +126,59 @@ Pacing
 [#170](https://github.com/NathanCoit/4GP6Capstone/issues/170) | This is not intended, we will look into locking the mouse to the game while the game is in focus.
 [#177](https://github.com/NathanCoit/4GP6Capstone/issues/177) | Same as [#170](https://github.com/NathanCoit/4GP6Capstone/issues/170).
 [#189](https://github.com/NathanCoit/4GP6Capstone/issues/189) | Multiple suggestions/complaints about the zooming in and out functionality. We will look into making the zooming functionality more visually pleasing/functional. Changing the ratio of zoom or zoom speed should help with this.
+
+###Saving
+**Issue** | **Plan/Response** 
+--- | ---
+[#56](https://github.com/NathanCoit/4GP6Capstone/issues/56) | We are aware of this and are planning to add it soon. You are able to save but notification that it actually occurred is obviously not there and would be very helpful feedback. This goes along with the previous issues discussing adding more UI/feedback.
+[#93](https://github.com/NathanCoit/4GP6Capstone/issues/93) | Currently this is not a major issue. However we do plan to implement the ability for the player to create a new save or overwrite their previous save in order to save space and be more efficient. 
+[#103](https://github.com/NathanCoit/4GP6Capstone/issues/103) | Same as [#56](https://github.com/NathanCoit/4GP6Capstone/issues/56).
+[#107](https://github.com/NathanCoit/4GP6Capstone/issues/107) | This is intended. We will add some sort of autosave or saving indication to let the player know that it is occurring. 
+[#120](https://github.com/NathanCoit/4GP6Capstone/issues/120) | This is a good suggestion. Adding a check for if the player has not saved when quitting the game will lower the risk of the player playing for long durations without saving and having their progress lost.
+[#144](https://github.com/NathanCoit/4GP6Capstone/issues/144) | Adding confirmation dialogue, the ability to choose to overwrite a save or create a new save file, and more detail shown for save files should clear this issue up.
+[#147](https://github.com/NathanCoit/4GP6Capstone/issues/147) | May be an issue of confusion as a save game file is created when a new game is started. Adding more details to distinguish different save files should help to clear up confusion. Also adding the ability to overwrite saves will lower the number of saves for each player.
+
+### Management To Combat Transition
+**Issue** | **Plan/Response** 
+--- | ---
+[#94](https://github.com/NathanCoit/4GP6Capstone/issues/94) | This is probably an issue with confusion as the player must have an enemy village selected to start a battle. Adding a tutorial to the beginning of the game and tooltips should clear up this confusion.
+
+## Main Menu
+### God Naming
+**Issue** | **Plan/Response** 
+--- | ---
+[#98](https://github.com/NathanCoit/4GP6Capstone/issues/98) | There is no real work around for this other than adding more details to the save file. This will help to further distinguish between two saves.
+[#108](https://github.com/NathanCoit/4GP6Capstone/issues/108) | We are going to implement a simple character cap for the name so that this cannot occur. Therefore the player will only be able to insert a name of X length (TBD).
+[#167](https://github.com/NathanCoit/4GP6Capstone/issues/167) | Same root cause as [#108](https://github.com/NathanCoit/4GP6Capstone/issues/108) as well as same fix. Capping name length will fix the display issue on loading game screen.
+
+### Sound
+**Issue** | **Plan/Response** 
+--- | ---
+[#90](https://github.com/NathanCoit/4GP6Capstone/issues/90) | Good suggestion. We are going to add more music as well as sound feedback throughout the game to enhance experience however the main menu is a focus point for these additions due to how barren it seems as of now.
+
+### Start Game Functionality
+**Issue** | **Plan/Response** 
+--- | ---
+[#121](https://github.com/NathanCoit/4GP6Capstone/issues/121) | We intend to add feedback that highlights the box red and tells user that the must enter a name to make this more clear. 
+[#129](https://github.com/NathanCoit/4GP6Capstone/issues/129) | Small issue. The God Name field will be cleared whenever the player leaves the New Game menu. Adding confirmation dialogue to let the player know they will lose any data entered will be added as well.
+
+### Look and Feel
+**Issue** | **Plan/Response** 
+--- | ---
+[#180](https://github.com/NathanCoit/4GP6Capstone/issues/180) | Main menu shown in testable game was a placeholder default menu to show off functionality. An actual Main Menu UI is being worked on at the moment that will replace the default Unity elements used.
+[#153](https://github.com/NathanCoit/4GP6Capstone/issues/153) | [#180](https://github.com/NathanCoit/4GP6Capstone/issues/180).
+
+### Game Loading
+**Issue** | **Plan/Response** 
+--- | ---
+[#140](https://github.com/NathanCoit/4GP6Capstone/issues/140) | Unable to reproduce at the time. Load game functionality will be looked at to ensure data is loaded properly. Also, save game functionality will be looked at to ensure all data is saved properly.
+[#168](https://github.com/NathanCoit/4GP6Capstone/issues/168) | Good suggestion. A confirmation dialogue will be added to lots UI elements of the save functionality to avoid accidental deletion.
+
+## Global
+### Hotkey Functionality
+**Issue** | **Plan/Response** 
+--- | ---
+[#91](https://github.com/NathanCoit/4GP6Capstone/issues/91) | We plan to change the hotkey menu to only validate set hotkeys on save instead of during hotkey changing. This will allow two hotkeys to be bound to the same key while the player is changing keys but not allow the player to save.
+[#96](https://github.com/NathanCoit/4GP6Capstone/issues/96) | The default start battle and build hotkeys will be changed to be different keys. The start battle hotkey will only work when an enemy village is selected which is not obvious at the moment without a tutorial.
+[#132](https://github.com/NathanCoit/4GP6Capstone/issues/132) | This is currently intended as having a hotkey to leave submenus should be speed up menu navigation. Adding a constant pause button to the HUD menu will allow the player to pause from any sub menu. Also changing the hotkey that pauses the game and the hotkey that exits sub menus will be considered.
+[#139](https://github.com/NathanCoit/4GP6Capstone/issues/139) | More testing will be done to ensure that the hotkey menu state syncs up with the HUD menu state shown to the player. This should ensure that if a button is clickable on screen, the corresponding hotkey will work as well. More information needed to reproduce.

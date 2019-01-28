@@ -180,6 +180,31 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 [#168](https://github.com/NathanCoit/4GP6Capstone/issues/168) | Good suggestion. A confirmation dialogue will be added to lots UI elements of the save functionality to avoid accidental deletion.
 
 ## Global
+
+### Options Menu
+**Issue** | **Plan/Response** 
+--- | ---
+[#54](https://github.com/NathanCoit/4GP6Capstone/issues/54) | Good suggestion to address the aesthetic of the menu. Will need to fiddle a bit more with the dimensions of certain text boxes, as well as remove the horizontal scroll bar from the options menu.
+[#57](https://github.com/NathanCoit/4GP6Capstone/issues/57) | Definitely a pretty big issue. Seems to be an error with saving options and will need to ensure that we aren’t overwriting the settings from the ones set before the start of the game.
+[#60](https://github.com/NathanCoit/4GP6Capstone/issues/60) | Easy enough to address. Should be a checkbox to remove clicking and dragging horizontally.
+[#76](https://github.com/NathanCoit/4GP6Capstone/issues/76) | The volume may have been set to 0 due to testing purposes and will be simple to change for future implementations. Good suggestion on including numbers with the volume slider. Volume setting defaulted to 0 when it could not read any setting from the players system. Will add a default value of non zero if no setting currently exists.
+[#81](https://github.com/NathanCoit/4GP6Capstone/issues/81) | Duplicate of [#57](https://github.com/NathanCoit/4GP6Capstone/issues/57).
+[#92](https://github.com/NathanCoit/4GP6Capstone/issues/92) | Should be a quick fix to allow the change of colour in slider bar for both hovering and clicking + dragging.
+[#100](https://github.com/NathanCoit/4GP6Capstone/issues/100) | Addressed in [#54](https://github.com/NathanCoit/4GP6Capstone/issues/54).
+[#111](https://github.com/NathanCoit/4GP6Capstone/issues/111) | Aesthetic/functional suggestion that will be taken into consideration (moving save and close to the bottom of the screen).
+[#112](https://github.com/NathanCoit/4GP6Capstone/issues/112) | Good suggestion to avoid overcrowding of a panel. Noted.
+[#113](https://github.com/NathanCoit/4GP6Capstone/issues/113) | Duplicate of [#57](https://github.com/NathanCoit/4GP6Capstone/issues/57).
+[#114](https://github.com/NathanCoit/4GP6Capstone/issues/114) | Intended but not yet implemented. We do not plan on reducing the models’ quality but more so focusing on removal of shadows, for example.
+[#123](https://github.com/NathanCoit/4GP6Capstone/issues/123) | The stuttering could be addressed by allowing the the scroll to go further than it’s supposed to and smoothly returning back to the end of the scroll.
+[#125](https://github.com/NathanCoit/4GP6Capstone/issues/125) | Similar to [#111](https://github.com/NathanCoit/4GP6Capstone/issues/111) and [#112](https://github.com/NathanCoit/4GP6Capstone/issues/112). This issue will be solved by solving the above two.
+[#127](https://github.com/NathanCoit/4GP6Capstone/issues/127) | Good suggestion to warn users before discarding changes.
+[#128](https://github.com/NathanCoit/4GP6Capstone/issues/128) | Similar idea to [#127](https://github.com/NathanCoit/4GP6Capstone/issues/127) but the other ‘direction’. Include a Settings Changed pop-up or something similar.
+[#131](https://github.com/NathanCoit/4GP6Capstone/issues/131) | Similar to [#125](https://github.com/NathanCoit/4GP6Capstone/issues/125). Renaming certain buttons to avoid confusion will be a quick fix.
+[#136](https://github.com/NathanCoit/4GP6Capstone/issues/136) | Similar to [#60](https://github.com/NathanCoit/4GP6Capstone/issues/60). 
+[#156](https://github.com/NathanCoit/4GP6Capstone/issues/156) | Good suggestion. Reordering of menus/panels should not be a difficult task for a more intuitive navigation.
+[#181](https://github.com/NathanCoit/4GP6Capstone/issues/181) | Similar to [#54](https://github.com/NathanCoit/4GP6Capstone/issues/54). 
+[#182](https://github.com/NathanCoit/4GP6Capstone/issues/182) | Similar to [#125](https://github.com/NathanCoit/4GP6Capstone/issues/125) and [#131](https://github.com/NathanCoit/4GP6Capstone/issues/131).
+
 ### Hotkey Functionality
 **Issue** | **Plan/Response** 
 --- | ---

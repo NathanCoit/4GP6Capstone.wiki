@@ -132,7 +132,7 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 [#177](https://github.com/NathanCoit/4GP6Capstone/issues/177) | Same as [#170](https://github.com/NathanCoit/4GP6Capstone/issues/170).
 [#189](https://github.com/NathanCoit/4GP6Capstone/issues/189) | Multiple suggestions/complaints about the zooming in and out functionality. We will look into making the zooming functionality more visually pleasing/functional. Changing the ratio of zoom or zoom speed should help with this.
 
-###Saving
+### Saving
 **Issue** | **Plan/Response** 
 --- | ---
 [#56](https://github.com/NathanCoit/4GP6Capstone/issues/56) | We are aware of this and are planning to add it soon. You are able to save but notification that it actually occurred is obviously not there and would be very helpful feedback. This goes along with the previous issues discussing adding more UI/feedback.

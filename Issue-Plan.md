@@ -90,7 +90,9 @@ Game Window | [#178](https://github.com/NathanCoit/4GP6Capstone/issues/178)
 [#70](https://github.com/NathanCoit/4GP6Capstone/issues/70) | This is an unintended feature of trying to have the pause menu available at any point in the game. A check will be added to ensure if the game is over that the player cannot open the pause menu.
 
 ### Blacksmith
+
 Note: The BlackSmith building, while included in the game, had no functionality implemented at the time of the testable game. 
+
 **Issue** | **Plan/Response** 
 --- | ---
 [#71](https://github.com/NathanCoit/4GP6Capstone/issues/71) | Pressing X is supposed to freeze the game camera and open the Blacksmith UI. The UI is not yet implemented so the game is just frozen.
@@ -110,7 +112,6 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 [#171](https://github.com/NathanCoit/4GP6Capstone/issues/171) | This is a good suggestion and a planned feature for the future. Adding feedback/confirmation messages throughout the game should eliminate confusion when an enemy god challenges the player. We also intend to implement some form of animation or warning ahead of time as before the enemy challenges the player so that the player may prepare accordingly.
 [#186](https://github.com/NathanCoit/4GP6Capstone/issues/186) | This is a good suggestion for the current state of the game as distinguishing between enemy gods is currently difficult. The intended fix for this is to have each god with easily distinguishable buildings and have the territory for each god use a different texture/art style for their land. 
 [#188](https://github.com/NathanCoit/4GP6Capstone/issues/188) | May add a tooltip/popup on new game that zooming in and out is a feature. We feel that zooming with a scroll wheel is a fairly intuitive feature and is not required to play the game.
-Analysis
 [#119](https://github.com/NathanCoit/4GP6Capstone/issues/119) | The player has the ability to expand their territory by conquering other gods territory. This is intended to make the player have challenges when trying to expand instead of being able to freely expand as they wish.
 Pacing
 [#86](https://github.com/NathanCoit/4GP6Capstone/issues/86) | We agree and we are working on balancing resource generation and toughness of other gods so that the game is good mix of action and strategy. 

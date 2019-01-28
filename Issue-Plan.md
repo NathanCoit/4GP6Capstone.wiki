@@ -40,3 +40,8 @@ Tooltips & Tutorial | [#80](https://github.com/NathanCoit/4GP6Capstone/issues/80
 Feedback Sound | [#148](https://github.com/NathanCoit/4GP6Capstone/issues/148)
 Game Window | [#178](https://github.com/NathanCoit/4GP6Capstone/issues/178)
 
+# Individual Issue Plans
+## Management Mode
+**Issue** | **Plan/Response** 
+--- | ---
+[#55](https://github.com/NathanCoit/4GP6Capstone/issues/55) | We are aware of this issue’s presence and originally this was the intended plan for the structures. However, after receiving feedback it seems as if it can be a cause for confusion and our plan is thus to change the implementation such that structures can only be built when they are fully contained within the border. 

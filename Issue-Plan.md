@@ -331,3 +331,4 @@ We also plan to increase usability of the game by adding tooltips throughout the
 
 ## Combat Mode
 ## Global
+Most issues that were presented cover what we want to do with this section. Adding along with it, we want to make the UI of the game consistent between management mode and combat mode to promote fluidity between the two. This is to prevent any jarring differences that would confuse the player. Not just consistent, but we’ll be looking into putting more effort into the aesthetics of the UI, options menu and tutorials once everything else has been sufficiently covered.

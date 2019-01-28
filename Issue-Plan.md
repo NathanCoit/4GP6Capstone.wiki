@@ -55,6 +55,8 @@ Game Window | [#178](https://github.com/NathanCoit/4GP6Capstone/issues/178)
 [#149](https://github.com/NathanCoit/4GP6Capstone/issues/149) | This issue is sufficiently similar to [#55](https://github.com/NathanCoit/4GP6Capstone/issues/55). The fix is also to bound the structures to being placed fully inside the border.
 [#152](https://github.com/NathanCoit/4GP6Capstone/issues/152) | We actually fixed this already. The model was simply not perfectly centered on the prefab. This has been adjusted and now the model appears central within its circle.
 [#157](https://github.com/NathanCoit/4GP6Capstone/issues/157) | Again, the root cause of this is the same as [#55](https://github.com/NathanCoit/4GP6Capstone/issues/55). Restricting each factions building to be fully within their build border will fix this as well. 
-[#157](https://github.com/NathanCoit/4GP6Capstone/issues/157) | Again, the root cause of this is the same as [#55](https://github.com/NathanCoit/4GP6Capstone/issues/55). Restricting each factions building to be fully within their build border will fix this as well. 
+[#179](https://github.com/NathanCoit/4GP6Capstone/issues/179) | Good suggestion. Not completely necessary to functionality but it will be added to waiting room as it is an ease of life improvement.
+
+### Tier Rewards
 
 

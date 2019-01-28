@@ -58,6 +58,8 @@ Game Window | [#178](https://github.com/NathanCoit/4GP6Capstone/issues/178)
 [#179](https://github.com/NathanCoit/4GP6Capstone/issues/179) | Good suggestion. Not completely necessary to functionality but it will be added to waiting room as it is an ease of life improvement.
 
 ### Tier Rewards
+**Issue** | **Plan/Response** 
+--- | ---
 [#58](https://github.com/NathanCoit/4GP6Capstone/issues/58) | This wasn’t implemented at the time but is now. There was a simple issue with the Duck God where it didn’t have tier rewards defined so there was nothing to return when ‘V’ was pressed. We fixed it. 
 [#65](https://github.com/NathanCoit/4GP6Capstone/issues/65) | Pressing ‘V’ pauses the game and sends user to tier rewards menu but because the tier rewards menu didn’t open for the Duck God (see #58) then when ‘V’ was pressed the game paused but no rewards overlay was brought up. So when he tried to press ‘B’ the game was paused and therefore it seemed broken. 
 [#97](https://github.com/NathanCoit/4GP6Capstone/issues/97) | Different point of view but exact same cause as [#65](https://github.com/NathanCoit/4GP6Capstone/issues/65). It locks camera cause the game is paused and there is no menu to bring it up so it just appears as if camera locks up. 
@@ -68,10 +70,14 @@ Game Window | [#178](https://github.com/NathanCoit/4GP6Capstone/issues/178)
 [#174](https://github.com/NathanCoit/4GP6Capstone/issues/174) | This is a good suggestion. We will definitely change the colour to help distinguish. However as far as the lines are concerned, we have played around with this and it is hard to add so we will add this to waiting room.
 
 ### HUD Button UI
+**Issue** | **Plan/Response** 
+--- | ---
 [#59](https://github.com/NathanCoit/4GP6Capstone/issues/59) | Current back button functionality in the HUD menu is not consistent. Adding a consistent back button into each HUD sub menu is a good suggestion and will be implemented.
 [#172](https://github.com/NathanCoit/4GP6Capstone/issues/172) | When the game is paused we plan to lock control of all other in-game functions. We missed this during first implementation but it will be added in the near future.
 
 ### Combat to Management Transition
+**Issue** | **Plan/Response** 
+--- | ---
 [#64](https://github.com/NathanCoit/4GP6Capstone/issues/64) | We are aware of this issue and have fixed it. Whenever returning from battle it would make a new game if the user had not previously saved and loaded their game since starting. 
 [#83](https://github.com/NathanCoit/4GP6Capstone/issues/83) | Same as [#64](https://github.com/NathanCoit/4GP6Capstone/issues/64).
 [#101](https://github.com/NathanCoit/4GP6Capstone/issues/101) | Same root cause as [#64](https://github.com/NathanCoit/4GP6Capstone/issues/64) and [#83](https://github.com/NathanCoit/4GP6Capstone/issues/83).

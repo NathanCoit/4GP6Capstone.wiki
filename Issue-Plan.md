@@ -235,6 +235,11 @@ The largest area prevalent throughout presented issues is the lack of visually p
 
 # Planned Features
 ## Management Mode
+For management mode we intend to implement an exploration element. We intend to add a “fog of war” mechanic so that areas not owned by the player cannot be seen unless they explore the unknown area. To explore areas, the player will have control of their god during management mode which they can move around the map to explore. This will give the player something to do while they are waiting for their resources to generate. Adding bonuses to the player for finding enemy villages or buildings before the enemy god challenges the player will incentivize the player to explore the map.
+
+Included with the exploration feature, we also plan to add hidden items throughout the map that will have an effect on the stats of your god. This will require more flushed out god stats to be implemented in combat mode for battle calculations. Find items in management mode will improve the stats of your god which we plan to make viewable through a “God Profile” menu. 
+
+We also plan to increase usability of the game by adding tooltips throughout the game to many in game elements. These will help the player figure out how features work or give the player information without cluttering the games UI. Also, as talked about in the issue analysis, we plan to implement a tutorial to the beginning of the game and a tutorial glossary feature for the player to look through when confused. 
 
 ## Combat Mode
 ## Global

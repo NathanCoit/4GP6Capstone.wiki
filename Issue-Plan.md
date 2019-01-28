@@ -269,6 +269,28 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 [#132](https://github.com/NathanCoit/4GP6Capstone/issues/132) | This is currently intended as having a hotkey to leave submenus should be speed up menu navigation. Adding a constant pause button to the HUD menu will allow the player to pause from any sub menu. Also changing the hotkey that pauses the game and the hotkey that exits sub menus will be considered.
 [#139](https://github.com/NathanCoit/4GP6Capstone/issues/139) | More testing will be done to ensure that the hotkey menu state syncs up with the HUD menu state shown to the player. This should ensure that if a button is clickable on screen, the corresponding hotkey will work as well. More information needed to reproduce.
 
+### Tooltips & Tutorial
+**Issue** | **Plan/Response** 
+--- | ---
+[#80](https://github.com/NathanCoit/4GP6Capstone/issues/80) | It is intended to include a tutorial to give players an understanding of mechanics and your overall goal. However, this is planned for later once the game is closer to the end of implementation.
+[#118](https://github.com/NathanCoit/4GP6Capstone/issues/118) | Things like functionality or mechanics of the game will be covered in the tutorial. However, good suggestion to include tooltips in case players forget. That being said, it isn’t of the highest priority at the moment but this will change once more has been finalized.
+[#126](https://github.com/NathanCoit/4GP6Capstone/issues/126) | Similar to [#80](https://github.com/NathanCoit/4GP6Capstone/issues/80) and [#118](https://github.com/NathanCoit/4GP6Capstone/issues/118). Will be addressed when tutorials and tooltips have been included.
+[#133](https://github.com/NathanCoit/4GP6Capstone/issues/133) | Similar to [#80](https://github.com/NathanCoit/4GP6Capstone/issues/80) and [#118](https://github.com/NathanCoit/4GP6Capstone/issues/118). Will be addressed when tutorials and tooltips have been included.
+[#151](https://github.com/NathanCoit/4GP6Capstone/issues/151) | Duplicate of [#80](https://github.com/NathanCoit/4GP6Capstone/issues/80).
+[#159](https://github.com/NathanCoit/4GP6Capstone/issues/159) | Unsure if the person who submitted this issue was trying to initiate battle upon themselves? However, once all of the models and tutorials have been implemented, there should be significantly less confusion as to how to approach the game.
+[#165](https://github.com/NathanCoit/4GP6Capstone/issues/165) | A good suggestion, especially since the UI is not yet finalized. Increasing visibility/readability of important stats will be taken into consideration.
+[#184](https://github.com/NathanCoit/4GP6Capstone/issues/184) | Duplicate of [#80](https://github.com/NathanCoit/4GP6Capstone/issues/80).
+
+### Feedback Sound
+**Issue** | **Plan/Response** 
+--- | ---
+[#148](https://github.com/NathanCoit/4GP6Capstone/issues/148) | Great suggestion to include feedback in the form of sound. This will help with confusion as to whether something has actually occurred or not. Perhaps the biggest obstacle to achieving this would be trying to maintain consistency between management mode and combat mode and thus will need to be addressed when the core mechanics have all been finalized.
+
+### Game Window
+**Issue** | **Plan/Response** 
+--- | ---
+[#178](https://github.com/NathanCoit/4GP6Capstone/issues/178) | Good suggestion and noted. We will lock the mouse to stay within the game’s window to avoid problems.
+
 # Analysis
 ## Management Mode
 From the issues presented by our peers, we have identified some areas of our game that had many overlapping issues. The areas with the largest complaints were; general confusion, the options menu, building mechanics, camera mechanics, saving functionality, settings functionality, and general UI/feedback issues throughout different menus. 

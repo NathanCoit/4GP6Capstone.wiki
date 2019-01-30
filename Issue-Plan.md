@@ -330,5 +330,11 @@ Included with the exploration feature, we also plan to add hidden items througho
 We also plan to increase usability of the game by adding tooltips throughout the game to many in game elements. These will help the player figure out how features work or give the player information without cluttering the games UI. Also, as talked about in the issue analysis, we plan to implement a tutorial to the beginning of the game and a tutorial glossary feature for the player to look through when confused. 
 
 ## Combat Mode
+From our requirements doc, combat mode is still missing a couple features including some abilities and the ability for a god to enter battle. These features will be implemented. We also plan to change how the UI works, making it less awkward to work with both on our end and the players end by moving it to the screen space and changing it to be more consistent with the UI found in management mode.
+
+We also still plan to implement conversations between gods before battle. They will exchange a few insults adding character and charm to the game. We will also finally add model for the gods and units, so they will no longer be various sizes of pickles. Gods specific maps will also be made, along with a larger variety of tiles to make those maps.
+
+Like management mode, we also plan to have a section of the tutorial explain how combat to alleviate all the confusion people had will how it function. We also add tooltips to help jogs players memories, should the forget anything from the tutorial.
+
 ## Global
 Most issues that were presented cover what we want to do with this section. Adding along with it, we want to make the UI of the game consistent between management mode and combat mode to promote fluidity between the two. This is to prevent any jarring differences that would confuse the player. Not just consistent, but we’ll be looking into putting more effort into the aesthetics of the UI, options menu and tutorials once everything else has been sufficiently covered.

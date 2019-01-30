@@ -340,17 +340,33 @@ Like management mode, we also plan to have a section of the tutorial explain how
 Most issues that were presented cover what we want to do with this section. Adding along with it, we want to make the UI of the game consistent between management mode and combat mode to promote fluidity between the two. This is to prevent any jarring differences that would confuse the player. Not just consistent, but we’ll be looking into putting more effort into the aesthetics of the UI, options menu and tutorials once everything else has been sufficiently covered.
 
 # Planned Schedule
-**Week of** | **Mode ** | **What do?**
+**Week of** | **Mode** | **What do?**
 --- | --- | ---
 Jan 28 | All | Test plan deliverable, Organize issues
- | CM | 
- | MM | 
+. | CM | 
+. | MM | 
 Feb 4 | All | Address issues concerning currently broken features, Clean up code, Group code review, Refactor, Conventions, Create generic tooltip/information box/confirmation box, Detailed UI design for Main Menu (sound included)
- | CM | Fix looping of music, Lock camera to the map, Add a skybox, Implement end-all units’ turn, Move all of UI into canvas space
- | MM | 
+. | CM | Fix looping of music, Lock camera to the map, Add a skybox, Implement end-all units’ turn, Move all of UI into canvas space
+. | MM | 
 Feb 11 | All | Next deliverable, Detailed UI design for Options Menu (Includes Hotkeys), Detailed sound design for Options Menu (feedback mostly)
- | CM | Implement Gods going into battle, Implement auto-ending of a unit’s turn, Implement Surrender and its associated calculations, Rebalance unit movement and map size
- | MM | Implement Blacksmith and worshipper upgrades, Implement different map textures for different gods
+. | CM | Implement Gods going into battle, Implement auto-ending of a unit’s turn, Implement Surrender and its associated calculations, Rebalance unit movement and map size
+. | MM | Implement Blacksmith and worshipper upgrades, Implement different map textures for different gods
 Feb 18 | All |  
- | CM | Unit selection/distribution before a battle, Finish the skeleton for Godly abilities
- | MM | Implement controlling god, god stats, and hidden treasures, Add audio/visual feedback for HUD, Improve HUD design, Add animations to Movable gods
+. | CM | Unit selection/distribution before a battle, Finish the skeleton for Godly abilities
+. | MM | Implement controlling god, god stats, and hidden treasures, Add audio/visual feedback for HUD, Improve HUD design, Add animations to Movable gods
+Feb 25 | All | 
+. | CM | Create a different kind of map for each God, Add models, Add sounds
+. | MM | Implement Fog of War, Detailed UI design for Tier Rewards 
+March 4 | All | Implement New Game Tutorial, Implement Tutorial Glossary
+. | CM | Add tooltips to everything
+. | MM | 
+March 11 | All | Add any missing models, Add any missing sound effects
+. | CM | Add pre-combat conversations, Make UI visually consistent with the rest of the UI, All the puns (!!!)
+. | MM | Add animations to buildings (placement, movement, upgrade), Add animations to being challenged, Add animations to Tier rewards/blacksmith, Add animation to victory/defeat/game over/game complete 
+March 18 | All | Catch up. Extra time in case you fell behind.
+. | CM | 
+. | MM | 
+March 25 | All | Catch up. Extra time in case you fell behind. FINISH NOW.
+. | CM | 
+. | MM | 
+

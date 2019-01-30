@@ -152,18 +152,18 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 ### Camera
 **Issue** | **Plan/Response**
 --- | ---
-[#61](https://github.com/NathanCoit/4GP6Capstone/issues/61) | Very important suggestion. Locking the camera prevents getting lost in space and being unable to find the playing field. Setting a border at which the camera cannot pass will be simple enough.
-[#62](https://github.com/NathanCoit/4GP6Capstone/issues/62) | This was caused due to a the slightly differently angled camera that was altered just before pushing to be playtested and has affected many thing such as visibility of god unit. Addressing placement of units as well as changing UI out of worldspace will fix this.
+[#61](https://github.com/NathanCoit/4GP6Capstone/issues/61) | Locking the camera prevents getting lost in space and being unable to find the playing field. Setting a border at which the camera cannot pass will be simple enough but will need to keep in mind that we are planning to make different sized maps. As such we need to be careful as to calculate the border of the map rather than picking a specific point. Priority: High.
+[#62](https://github.com/NathanCoit/4GP6Capstone/issues/62) | This was caused due to an alteration to the camera angle just before pushing to be playtested and has affected many thing such as visibility of god unit. Addressing placement of units as well as changing UI out of worldspace will fix this. Priority: High.
 [#190](https://github.com/NathanCoit/4GP6Capstone/issues/190) | Duplicate of [#61](https://github.com/NathanCoit/4GP6Capstone/issues/61).
 
 ### Menus
 **Issue** | **Plan/Response** 
 --- | ---
 [#68](https://github.com/NathanCoit/4GP6Capstone/issues/68) | Similar to [#62](https://github.com/NathanCoit/4GP6Capstone/issues/62) and will be addressed as such.
-[#84](https://github.com/NathanCoit/4GP6Capstone/issues/84) | We goofed a little here and aren’t closing the menu once after you deselect a unit nor are we restarting the menu/action navigation upon reselecting a unit. Will be an easy fix.
+[#84](https://github.com/NathanCoit/4GP6Capstone/issues/84) | We goofed here. We aren’t closing the menu after you try to deselect a unit nor are we restarting the menu/action navigation upon re-selecting a unit. Will be an easy fix to improve the response of the system to feel more intuitive. Priority: High.
 [#106](https://github.com/NathanCoit/4GP6Capstone/issues/106) | Similar to [#62](https://github.com/NathanCoit/4GP6Capstone/issues/62) and will be addressed as such.
-[#161](https://github.com/NathanCoit/4GP6Capstone/issues/161) | Good suggestion that will push us to make a cleaner and more informative UI to avoid cluttering on the playing field. When we move the UI from worldspace to (what I guess would be called) screenspace, we will place things like unit’s health there
-[#175](https://github.com/NathanCoit/4GP6Capstone/issues/175) | Upon importing the models and creation of the tutorial, there should not be a need to have the god unit selected at the beginning of combat. Supplementary issue addressed in [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84).
+[#161](https://github.com/NathanCoit/4GP6Capstone/issues/161) | Good suggestion that will push us to make a cleaner and more informative UI to avoid cluttering on the playing field. When we move the UI from worldspace to canvas space, we will place things like unit’s health there. The more organised the UI, the easier it is to understand the state of the game (and thus the better discoverability will be). Priority: Medium.
+[#175](https://github.com/NathanCoit/4GP6Capstone/issues/175) | Upon importing the models and creation of the tutorial, there should not be a need to have the god unit selected at the beginning of combat since the confusion stems from not knowing that the god is a unit on its own. Supplementary issue of having multiple action menus open will be addressed with [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84). Priority: Low (for now).
 [#187](https://github.com/NathanCoit/4GP6Capstone/issues/187) | Similar to [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84) and will be addressed as such.
 [#191](https://github.com/NathanCoit/4GP6Capstone/issues/191) | Addressed in [#62](https://github.com/NathanCoit/4GP6Capstone/issues/62).
 
@@ -171,37 +171,37 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 **Issue** | **Plan/Response** 
 --- | ---
 [#63](https://github.com/NathanCoit/4GP6Capstone/issues/63) | Addressed in [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84).
-[#66](https://github.com/NathanCoit/4GP6Capstone/issues/66) | Excellent suggestion! An end-all button would also make testing significantly faster. Will be implemented as soon as the UI has been moved out of worldspace to avoid further floating UI elements.
-[#95](https://github.com/NathanCoit/4GP6Capstone/issues/95) | This is an issue with raytracing and what it considers to be the “unit” - there is inconsistency between considering the model the unit or the tile it is placed on as the unit. Ideally, clicking on either will suffice for selecting that unit/enemy.
-[#137](https://github.com/NathanCoit/4GP6Capstone/issues/137) | Somewhat will be addressed in a tutorial, but it’s a good idea to grey out actions that cannot be performed.
-[#143](https://github.com/NathanCoit/4GP6Capstone/issues/143) | Probably did not end the turn of the God unit. This confusion should be addressed similarly to [#175](https://github.com/NathanCoit/4GP6Capstone/issues/175).
-[#150](https://github.com/NathanCoit/4GP6Capstone/issues/150) | The option to surrender have not yet been implemented but is an intended feature.
-[#158](https://github.com/NathanCoit/4GP6Capstone/issues/158) | Partially addressed with a tutorial but a good suggestion to make UI consistent with management mode. Unlikely to be addressed first as core mechanics take precedence.
-[#160](https://github.com/NathanCoit/4GP6Capstone/issues/160) | Will be addressed with a tutorial to avoid so much confusion with game mechanics.
+[#66](https://github.com/NathanCoit/4GP6Capstone/issues/66) | Excellent suggestion! An end-all button would be incredibly convenient for the player but would also make testing for us significantly faster. Will be implemented as soon as the UI has been moved out of worldspace to avoid even more floating UI elements. Priority: Medium-High.
+[#95](https://github.com/NathanCoit/4GP6Capstone/issues/95) | This is an issue with ray tracing and what clicking considers to be the unit - there is inconsistency between considering the model the unit or the tile it is placed on as the unit. The signifiers are there but the affordances are missing at some points, essentially. Ideally, clicking on either will suffice for selecting that unit/enemy. Priority: Medium-High.
+[#137](https://github.com/NathanCoit/4GP6Capstone/issues/137) | Greying out and disabling actions that cannot be executed by the unit is a good suggestion. This will improve signifiers and affordances so players are not confused as to why the Attack action doesn’t do anything. Priority: Medium-Low.
+[#143](https://github.com/NathanCoit/4GP6Capstone/issues/143) | The tester probably did not end the turn of the God unit. This confusion should be addressed similarly to [#175](https://github.com/NathanCoit/4GP6Capstone/issues/175) by including a tutorial so that they understand that the God is also a unit that has an action each turn. Priority: Low (for now).
+[#150](https://github.com/NathanCoit/4GP6Capstone/issues/150) | The option to surrender has not yet been implemented but is an intended feature. Worshipper counts and morale will be recalculated with a penalty prior to returning to management mode. Priority: Medium-High.
+[#158](https://github.com/NathanCoit/4GP6Capstone/issues/158) | Making the UI consistent with management mode is a good idea so that the conceptual model developed in management mode can transfer a little more to combat mode. However, this is unlikely to be addressed first as core mechanics such as getting Godly abilities to work take precedence. Priority: Low (for now).
+[#160](https://github.com/NathanCoit/4GP6Capstone/issues/160) | The same issue as [#143](https://github.com/NathanCoit/4GP6Capstone/issues/143).
 
 ### Sound
 **Issue** | **Plan/Response** 
 --- | ---
-[#74](https://github.com/NathanCoit/4GP6Capstone/issues/74) | Music cutting out may be an issue with the looping. Noted and will look into this as it should be a very easy fix.
+[#74](https://github.com/NathanCoit/4GP6Capstone/issues/74) | Music cutting out may be an issue with the looping. Noted and will look into this as it should be a very easy fix. We don’t want to interrupt the immersion, do we?
 
 ### Mechanics
 **Issue** | **Plan/Response** 
 --- | ---
 [#67](https://github.com/NathanCoit/4GP6Capstone/issues/67) | Similar to [#95](https://github.com/NathanCoit/4GP6Capstone/issues/95).
 [#69](https://github.com/NathanCoit/4GP6Capstone/issues/69) | Similar to [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84).
-[#75](https://github.com/NathanCoit/4GP6Capstone/issues/75) | Though we currently have different shades of colours to indicate whether they have used up their actions for that turn (light green means not yet acted, dark green means their turn has ended), this should be clearer once we import the unit models. As of right now, the plan is to have them have idle animations as they wait for their orders, then have their models be greyed over and no longer perform any idle animations to convey that their turn has ended.
-[#77](https://github.com/NathanCoit/4GP6Capstone/issues/77) | I honestly don’t know what to say to this LOL. As of right now, we aren’t sure why combat mode would reset after idling for three hours, but needing to spend three hours inside one battle seems so incredibly unlikely that we’re inclined to ignore this issue (at least for now).
-[#78](https://github.com/NathanCoit/4GP6Capstone/issues/78) | We’re inclined to ignore this suggestion as well since being unable to move diagonally and the exclusion of flanking bonuses are intended.
-[#79](https://github.com/NathanCoit/4GP6Capstone/issues/79) | Another excellent suggestion! Auto-ended a unit’s turn once they are unable to attack after expending their movement action is a great idea. This will smoothen out gameplay and make it more intuitive.
+[#75](https://github.com/NathanCoit/4GP6Capstone/issues/75) | Though we currently have different shades of colours to indicate whether units have expended their actions for that turn (light green means not yet acted, dark green means their turn has ended), this should be even clearer once we import the unit models. The plan is for units to have idle animations as they wait for their orders, then their models be greyed out and no longer perform any idle animations to convey that their turn has ended. Overall a feedback issue. Priority: Medium.
+[#77](https://github.com/NathanCoit/4GP6Capstone/issues/77) | I honestly don’t know what to say to this LOL. As of right now, we aren’t sure why combat mode would reset after idling for three hours, but needing to spend three hours inside one battle seems so incredibly unlikely that we’re inclined to ignore this issue (at least for now). We also weren’t given any indication as to what they were doing for three hours so we can’t feasibly reproduce this issue. Priority: none.
+[#78](https://github.com/NathanCoit/4GP6Capstone/issues/78) | We’re inclined to ignore this suggestion as well since being unable to move diagonally and the exclusion of flanking bonuses are intended. Priority: none.
+[#79](https://github.com/NathanCoit/4GP6Capstone/issues/79) | Another excellent suggestion! Auto-ended a unit’s turn once they are unable to attack after expending their movement action is a great idea. This will smoothen out gameplay and make it more intuitive by reducing the number of clicks necessary to play the game. Priority: Medium.
 [#102](https://github.com/NathanCoit/4GP6Capstone/issues/102) | Similarly addressed in [#95](https://github.com/NathanCoit/4GP6Capstone/issues/95).
-[#115](https://github.com/NathanCoit/4GP6Capstone/issues/115) | Having a cancel button seems a bit redundant but it doesn’t seem like such a small addition could hurt. The player may be unaware that clicking onto anything else will close the actions menu so a cancel button would be beneficial.
+[#115](https://github.com/NathanCoit/4GP6Capstone/issues/115) | Having a cancel button seems a bit redundant since clicking away from the unit will (soon) deselect them, but including such a small addition will not hurt. The player may be unaware that clicking onto anything else will close the actions menu so a cancel button would be beneficial. This will help improve discoverability as players won’t be confused as to how to deselect whatever unit they have chosen. Priority: Medium.
 [#124](https://github.com/NathanCoit/4GP6Capstone/issues/124) | Similarly addressed in [#84](https://github.com/NathanCoit/4GP6Capstone/issues/84) and [#115](https://github.com/NathanCoit/4GP6Capstone/issues/115).
 [#130](https://github.com/NathanCoit/4GP6Capstone/issues/130) | Similar to [#150](https://github.com/NathanCoit/4GP6Capstone/issues/150).
-[#142](https://github.com/NathanCoit/4GP6Capstone/issues/142) | No description nor ways to reproduce this issue so we’re inclined to ignore it. As of right now, the player has the ability to attack enemy units so we’re unsure as to how this issue arose.
-[#146](https://github.com/NathanCoit/4GP6Capstone/issues/146) | Certain abilities have yet to be implemented and finishing up such core mechanics are at the top of our priority list. This will be addressed soon.
-[#155](https://github.com/NathanCoit/4GP6Capstone/issues/155) | There seems to be some wonky calculations going that need to be addressed. Since this is a part of core mechanics, this will also be addressed first.
+[#142](https://github.com/NathanCoit/4GP6Capstone/issues/142) | There aren’t any descriptions nor ways to reproduce this issue so we’re inclined to ignore it. As of right now, the player has the ability to attack enemy units so we’re unsure as to how this issue arose. Priority: none.
+[#146](https://github.com/NathanCoit/4GP6Capstone/issues/146) | Certain abilities have yet to be implemented and finishing up these core mechanics are at the top of our priority list. This will be addressed soon. Priority: High.
+[#155](https://github.com/NathanCoit/4GP6Capstone/issues/155) | There seems to be some wonky calculations going that need to be addressed. Since this is a part of core mechanics, this will also be addressed first. Priority: Very High.
 [#162](https://github.com/NathanCoit/4GP6Capstone/issues/162) | Similar to [#155](https://github.com/NathanCoit/4GP6Capstone/issues/155).
-[#183](https://github.com/NathanCoit/4GP6Capstone/issues/183) | We’re inclined to ignore this issue as being able to move through your own units is already possible.
+[#183](https://github.com/NathanCoit/4GP6Capstone/issues/183) | We’re inclined to ignore this issue as being able to move through your own units is already possible so we aren’t sure how this issue arose. Priority: none.
 
 
 ## Main Menu
@@ -240,24 +240,24 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 ### Options Menu
 **Issue** | **Plan/Response** 
 --- | ---
-[#54](https://github.com/NathanCoit/4GP6Capstone/issues/54) | Good suggestion to address the aesthetic of the menu. Will need to fiddle a bit more with the dimensions of certain text boxes, as well as remove the horizontal scroll bar from the options menu.
-[#57](https://github.com/NathanCoit/4GP6Capstone/issues/57) | Definitely a pretty big issue. Seems to be an error with saving options and will need to ensure that we aren’t overwriting the settings from the ones set before the start of the game.
-[#60](https://github.com/NathanCoit/4GP6Capstone/issues/60) | Easy enough to address. Should be a checkbox to remove clicking and dragging horizontally.
-[#76](https://github.com/NathanCoit/4GP6Capstone/issues/76) | The volume may have been set to 0 due to testing purposes and will be simple to change for future implementations. Good suggestion on including numbers with the volume slider. Volume setting defaulted to 0 when it could not read any setting from the players system. Will add a default value of non zero if no setting currently exists.
+[#54](https://github.com/NathanCoit/4GP6Capstone/issues/54) | Good suggestion to address the aesthetic of the menu. Will need to fiddle a bit more with the dimensions of certain text boxes, as well as remove the horizontal scroll bar from the options menu since it is unnecessary. Priority: Medium.
+[#57](https://github.com/NathanCoit/4GP6Capstone/issues/57) | A big issue we did not catch before submitting our game to be playtested. There seems to be an error when trying to save the options after changing them after the game has been started. Will need to check that we aren’t accidentally overwriting settings with the main menu’s settings (even though settings should be the same across main menu and in-game options menus). Priority: High.
+[#60](https://github.com/NathanCoit/4GP6Capstone/issues/60) | Easy enough to address. Should be a checkbox to remove clicking and dragging horizontally. There really is no reason that the options menu can be dragged in any direction that isn’t up or down so removing that will improve mapping and conceptual models. Priority: Low, but easy fix.
+[#76](https://github.com/NathanCoit/4GP6Capstone/issues/76) | The volume may have been set to 0 due to testing purposes and will be simple to change for future implementations. Good suggestion on including numbers with the volume slider. Volume setting defaulted to 0 when it could not read any setting from the players system. Will add a default value of non zero if no setting currently exists. Priority: Low.
 [#81](https://github.com/NathanCoit/4GP6Capstone/issues/81) | Duplicate of [#57](https://github.com/NathanCoit/4GP6Capstone/issues/57).
-[#92](https://github.com/NathanCoit/4GP6Capstone/issues/92) | Should be a quick fix to allow the change of colour in slider bar for both hovering and clicking + dragging.
+[#92](https://github.com/NathanCoit/4GP6Capstone/issues/92) | Adjusting the slider to change colour upon both hovering and clicking + dragging will improve feedback so users don’t get confused as to whether they still have the volume changer bar selected. Priority: Medium-Low.
 [#100](https://github.com/NathanCoit/4GP6Capstone/issues/100) | Addressed in [#54](https://github.com/NathanCoit/4GP6Capstone/issues/54).
-[#111](https://github.com/NathanCoit/4GP6Capstone/issues/111) | Aesthetic/functional suggestion that will be taken into consideration (moving save and close to the bottom of the screen).
-[#112](https://github.com/NathanCoit/4GP6Capstone/issues/112) | Good suggestion to avoid overcrowding of a panel. Noted.
+[#111](https://github.com/NathanCoit/4GP6Capstone/issues/111) | Aesthetic/functional suggestion that will be taken into consideration (moving save and close to the bottom of the screen). Most options menus have them in convenient places so making ours consistent with others will establish a stronger conceptual model. Priority: Medium-Low.
+[#112](https://github.com/NathanCoit/4GP6Capstone/issues/112) | Good suggestion to avoid overcrowding of a panel, as this will simplify each individual options menu panel thus increasing readability. However, we are more focused on other aspects of the game rather than the options menus. Priority: Low.
 [#113](https://github.com/NathanCoit/4GP6Capstone/issues/113) | Duplicate of [#57](https://github.com/NathanCoit/4GP6Capstone/issues/57).
-[#114](https://github.com/NathanCoit/4GP6Capstone/issues/114) | Intended but not yet implemented. We do not plan on reducing the models’ quality but more so focusing on removal of shadows, for example.
-[#123](https://github.com/NathanCoit/4GP6Capstone/issues/123) | The stuttering could be addressed by allowing the the scroll to go further than it’s supposed to and smoothly returning back to the end of the scroll.
-[#125](https://github.com/NathanCoit/4GP6Capstone/issues/125) | Similar to [#111](https://github.com/NathanCoit/4GP6Capstone/issues/111) and [#112](https://github.com/NathanCoit/4GP6Capstone/issues/112). This issue will be solved by solving the above two.
-[#127](https://github.com/NathanCoit/4GP6Capstone/issues/127) | Good suggestion to warn users before discarding changes.
-[#128](https://github.com/NathanCoit/4GP6Capstone/issues/128) | Similar idea to [#127](https://github.com/NathanCoit/4GP6Capstone/issues/127) but the other ‘direction’. Include a Settings Changed pop-up or something similar.
-[#131](https://github.com/NathanCoit/4GP6Capstone/issues/131) | Similar to [#125](https://github.com/NathanCoit/4GP6Capstone/issues/125). Renaming certain buttons to avoid confusion will be a quick fix.
+[#114](https://github.com/NathanCoit/4GP6Capstone/issues/114) | Intended but not yet implemented. We do not plan on reducing the models’ quality but removal of shadows instead, for example. Since this doesn’t affect gameplay aside for people with low-end PCs, we aren’t looking to fix this right now. Priority: Low.
+[#123](https://github.com/NathanCoit/4GP6Capstone/issues/123) | The stuttering could be happening because the panel is trying to snap back to the appropriate visible sections. We could try to address this by slowly moving the panel back to the appropriate parts rather than snapping back to it. That being said, I don’t spend most of my time trying to scroll past the end of a screen. Priority: Low.
+[#125](https://github.com/NathanCoit/4GP6Capstone/issues/125) | Similar to [#111](https://github.com/NathanCoit/4GP6Capstone/issues/111) and [#112](https://github.com/NathanCoit/4GP6Capstone/issues/112). This issue will be solved by solving those two.
+[#127](https://github.com/NathanCoit/4GP6Capstone/issues/127) | Good suggestion to warn users before discarding changes. Doing so will improve discoverability and feedback to the users. Priority: Medium-Low.
+[#128](https://github.com/NathanCoit/4GP6Capstone/issues/128) | Similar idea to [#127](https://github.com/NathanCoit/4GP6Capstone/issues/127) but the other ‘direction’. Include a Settings Changed pop-up or something similar. Priority: Medium-Low.
+[#131](https://github.com/NathanCoit/4GP6Capstone/issues/131) | Similar to [#125](https://github.com/NathanCoit/4GP6Capstone/issues/125).  Renaming certain buttons to avoid confusion will improve discoverability. Priority: Medium-Low.
 [#136](https://github.com/NathanCoit/4GP6Capstone/issues/136) | Similar to [#60](https://github.com/NathanCoit/4GP6Capstone/issues/60). 
-[#156](https://github.com/NathanCoit/4GP6Capstone/issues/156) | Good suggestion. Reordering of menus/panels should not be a difficult task for a more intuitive navigation.
+[#156](https://github.com/NathanCoit/4GP6Capstone/issues/156) | Good suggestion. Reordering of menus/panels should not be a difficult task for a more intuitive navigation. Priority: Low.
 [#181](https://github.com/NathanCoit/4GP6Capstone/issues/181) | Similar to [#54](https://github.com/NathanCoit/4GP6Capstone/issues/54). 
 [#182](https://github.com/NathanCoit/4GP6Capstone/issues/182) | Similar to [#125](https://github.com/NathanCoit/4GP6Capstone/issues/125) and [#131](https://github.com/NathanCoit/4GP6Capstone/issues/131).
 
@@ -272,24 +272,24 @@ Note: The BlackSmith building, while included in the game, had no functionality 
 ### Tooltips & Tutorial
 **Issue** | **Plan/Response** 
 --- | ---
-[#80](https://github.com/NathanCoit/4GP6Capstone/issues/80) | It is intended to include a tutorial to give players an understanding of mechanics and your overall goal. However, this is planned for later once the game is closer to the end of implementation.
-[#118](https://github.com/NathanCoit/4GP6Capstone/issues/118) | Things like functionality or mechanics of the game will be covered in the tutorial. However, good suggestion to include tooltips in case players forget. That being said, it isn’t of the highest priority at the moment but this will change once more has been finalized.
+[#80](https://github.com/NathanCoit/4GP6Capstone/issues/80) | It is intended to include a tutorial to give players an understanding of mechanics and their overall goal. However, this is planned for later once the game is closer to the end of implementation. Priority: Low (for now but will be High after implementation of all important mechanics have been fleshed out).
+[#118](https://github.com/NathanCoit/4GP6Capstone/issues/118) | Things like functionality or mechanics of the game will be covered in the tutorial. However, good suggestion to include tooltips in case players forget and improve discoverability. That being said, it isn’t of the highest priority at the moment but this will change once more has been finalized. Priority: Low.
 [#126](https://github.com/NathanCoit/4GP6Capstone/issues/126) | Similar to [#80](https://github.com/NathanCoit/4GP6Capstone/issues/80) and [#118](https://github.com/NathanCoit/4GP6Capstone/issues/118). Will be addressed when tutorials and tooltips have been included.
 [#133](https://github.com/NathanCoit/4GP6Capstone/issues/133) | Similar to [#80](https://github.com/NathanCoit/4GP6Capstone/issues/80) and [#118](https://github.com/NathanCoit/4GP6Capstone/issues/118). Will be addressed when tutorials and tooltips have been included.
 [#151](https://github.com/NathanCoit/4GP6Capstone/issues/151) | Duplicate of [#80](https://github.com/NathanCoit/4GP6Capstone/issues/80).
-[#159](https://github.com/NathanCoit/4GP6Capstone/issues/159) | Unsure if the person who submitted this issue was trying to initiate battle upon themselves? However, once all of the models and tutorials have been implemented, there should be significantly less confusion as to how to approach the game.
-[#165](https://github.com/NathanCoit/4GP6Capstone/issues/165) | A good suggestion, especially since the UI is not yet finalized. Increasing visibility/readability of important stats will be taken into consideration.
+[#159](https://github.com/NathanCoit/4GP6Capstone/issues/159) | Unsure if the person who submitted this issue was trying to initiate battle upon themselves? However, once all of the models and tutorials have been implemented, there should be significantly less confusion as to how to approach the game (better discoverability). Priority: Medium.
+[#165](https://github.com/NathanCoit/4GP6Capstone/issues/165) | A good suggestion, especially since the UI is not yet finalized. Increasing visibility/readability of important stats will be taken into consideration so that the state of the game (discoverability) and what certain actions will do to their resources (feedback). Priority: Medium.
 [#184](https://github.com/NathanCoit/4GP6Capstone/issues/184) | Duplicate of [#80](https://github.com/NathanCoit/4GP6Capstone/issues/80).
 
 ### Feedback Sound
 **Issue** | **Plan/Response** 
 --- | ---
-[#148](https://github.com/NathanCoit/4GP6Capstone/issues/148) | Great suggestion to include feedback in the form of sound. This will help with confusion as to whether something has actually occurred or not. Perhaps the biggest obstacle to achieving this would be trying to maintain consistency between management mode and combat mode and thus will need to be addressed when the core mechanics have all been finalized.
+[#148](https://github.com/NathanCoit/4GP6Capstone/issues/148) | Great suggestion to include feedback in the form of sound. This will help with confusion as to whether something has actually occurred or not. Perhaps the biggest obstacle to achieving this would be trying to maintain consistency in terms of sound design between management mode and combat mode and thus will need to be addressed when the core mechanics have all been finalized. Priority: Medium.
 
 ### Game Window
 **Issue** | **Plan/Response** 
 --- | ---
-[#178](https://github.com/NathanCoit/4GP6Capstone/issues/178) | Good suggestion and noted. We will lock the mouse to stay within the game’s window to avoid problems.
+[#178](https://github.com/NathanCoit/4GP6Capstone/issues/178) | Good suggestion and noted. We will lock the mouse to stay within the game’s window to avoid problems. Priority: Medium.
 
 # Analysis
 ## Management Mode

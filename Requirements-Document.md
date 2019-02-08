@@ -1044,5 +1044,5 @@ Specific assets for each worshipper unit. Each unit should be, ideally, distinct
 ***
 The requirements document has taken into account the sales demo feedback.
 
-
+This document has been updated taking into account information from the issues received.
 

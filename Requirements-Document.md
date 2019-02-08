@@ -62,7 +62,7 @@ Any constraints set by Dr. Carette regarding the project. Currently those are th
 
 ### Implementation Environment of the Current System
 
-* The project must be made to run on a computer running the Windows 10 OS.
+* The project must be made to run on a computer running the Windows 10 or Mac OS.
 * Input devices required must be commonly available, such as mouse and keyboard or a USB controller. Unusual control devices (such as VR headsets) are not to be used.
 
 ### Partner or Collaborative Applications
@@ -102,7 +102,7 @@ Any constraints set by Dr. Carette regarding the project. Currently those are th
 - Unit: A certain number of worshippers or a god specific unit. Units can engage in combat with other units.
 - Unique Unit: A unit that can only be constructed by one specific god. These units have a unique appearance and a niche use.
 - Village: A place where worshippers live. A village is associated with a specific god. All worshippers in that village worship that god.
-- Worshiper: A person who worships a specific god. If that god is the player, the worshipper is under the player’s control and can be used in combat or to construct buildings.
+- Worshipper: A person who worships a specific god. If that god is the player, the worshipper is under the player’s control and can be used in combat or to construct buildings.
 
 ## Relevant Facts and Assumptions
 
@@ -133,12 +133,12 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 - The project will include two gameplay modes; management mode and combat mode.
 
 #### Management Mode
-- In management mode, the player will able to view the world and interact will the villages that are in their control. The player will also be able to build additional buildings in their villages, choose to construct unique units or combine worshippers into stronger units.
+- In management mode, the player will able to view the world and interact with the villages that are in their control. The player will also be able to build additional buildings in their villages, choose to construct unique units or combine worshippers into stronger units.
 - To initiate combat against an enemy god, they must select the opposing village and declare war upon them.
 
 #### Combat Mode
-- In combat mode the player will be presented with a view of the small area where combat will take place. The players and the enemy’s units will be arranged on a grid, with the player's god and the enemy's god displayed above. The player and the enemy will take turn moving each of their units. Moving one unit onto another will result in those units fighting. Units will receive HP damage based on the opposing units damage stat. If this results in a unit HP reaching 0, the unit is dead and removed from the battlefield.
-- The battle ends when all of either the player's or the enemy’s units are dead, or when the player chooses to retreat. Retreating results in the living units surviving and a morale loss proportional to the units lost.
+- In combat mode the player will be presented with a view of the small area where combat will take place. The players and the enemy’s units will be arranged on a grid, where the player's god and the enemy's god displayed floating above. The player and the enemy will take turn moving each of their units. The player will be able to select one of their units to move and attack the enemy’s units. Units will receive HP (or more accurately, worshipper count associated with that unit) damage based on the opposing unit’s damage stat. If this results in a unit HP reaching 0, the unit is dead and removed from the battlefield.
+- The battle ends when all of either the player's or the enemy’s units are dead, or when the player chooses to retreat. Retreating results in the retrieval of surviving units and a morale loss proportional to the units lost plus a penalty for surrendering.
 - The player or the enemy can also choose to have their god enter the battlefield at any time. Gods are very effective in combat, but will not return if killed. If the player’s god dies, the game is reset to the last tier checkpoint. If the player defeats the enemy god, the player takes control of all that god’s villages and worshippers.
 
 
@@ -273,7 +273,7 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 
 | PUC No. 15 | Event: Perform Godly Action |
 |:--------------:| ------------------------------ |
-|**Trigger**| The game is in combat mode and the player selects a Godly ability to use/  |
+|**Trigger**| The game is in combat mode and the player selects a Godly ability to use  |
 |**Preconditions**| The game is in combat mode. It is the player’s turn. The player has enough faith. |
 |**Procedure**| 1. Get godly action selection <br> 2. Select target. <br> 3. Calculate the effect of the godly action. |
 |**Outcome**| The player unleashes a powerful attack on the enemy. |
@@ -303,8 +303,8 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 |:--------------:| ------------------------------ |
 |**Trigger**| The player’s God hp goes down to 0. |
 |**Preconditions**| The game is in combat mode and all the player’s units have been defeated.|
-|**Procedure**| 1. Determine last completed tier checkpoint. <br> 2. Load assets from checkpoint save. <br> 3. Overwrite save file to last completed tier checkpoint. |
-|**Outcome**| Returns player to respective checkpoint. |
+|**Procedure**| 1. Determine last completed tier checkpoint. <br> 2. Load assets from checkpoint save. <br> 3. Load last save made. |
+|**Outcome**| Returns player to last save. |
 
 | PUC No. 20 | Event: Player Explores |
 |:--------------:| ------------------------------ |
@@ -498,81 +498,81 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : CM-01 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 14, 16  | **Originator:** Nathan |
-| **Description:** | The player and enemy will each takes turns making actions. |
-| **Rationale** | Each god will have a speed stat that will determine their rate of turns. |
+| **Description:** | The player and enemy will each takes turns making actions. Since the player will typically be initiating battle against the enemy God, the player has the first turn to control their God and units. Afterwards, the game alternates between enemy and player phases. |
+| **Rationale** | Using turns controls the flow of the game to allow for thoughtful or strategic gameplay to avoid the stress of a timer, for example. |
 | **Fit Criterion** | A player and enemy will each be able to take a turn. |
 | **Priority** | Very high |
 
 | ID : CM-02 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 14  | **Originator:** Nathan |
-| **Description:** | The player will be able to select from their units once per turn to perform an action |
-| **Rationale** | Each turn, the player will select each of their units and perform an action. Each unit is then allowed to perform an action once per turn to influence the battle. |
+| **Description:** | The player will be able to select from their units once per turn to perform an action from their set of actions. The selected unit will be able to perform movement and/or combat actions. |
+| **Rationale** | Being able to select a particular unit is the first step to having control over the battlefield as well as control over the execution of the player’s strategy. |
 | **Fit Criterion** | Each unit is selectable in battle. |
 | **Priority** | Very high |
 
 | ID : CM-03 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 14, 16  | **Originator:** Nathan |
-| **Description:** | A unit will be able to perform an **ATTACKING** action once per turn. |
-| **Rationale** | An action can consist of attacking another unit, providing a beneficial effect, applying a negative effect,  or moving. |
-| **Fit Criterion** | The unit will be able to perform one action each turn. |
+| **Description:** | A God unit’s combat action list consists of attacking other units, providing a beneficial effect to friendly units and applying a negative effect to enemy units. Regular worshipper units may only attack enemy units. |
+| **Rationale** | Actions are necessary to progress in combat mode (i.e. you can’t just stand around doing nothing). |
+| **Fit Criterion** | The unit will be able to perform one combat action each turn. |
 | **Priority** | Very high |
 
 | ID : CM-04 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 14  | **Originator:** Nathan |
-| **Description:** | A unit will be able to target **AN ENEMY** unit. |
-| **Rationale** | A unit can target an enemy unit or ally unit while performing an action. |
-| **Fit Criterion** | A unit is able to select another unit after selecting an action. |
+| **Description:** | A unit is able to move at most two tiles during their turn. |
+| **Rationale** | On each unit’s turn, the unit is allowed to move around the battlefield. Being able to reposition to attack, for example, is absolutely necessary in any combat-oriented strategy game. |
+| **Fit Criterion** | A unit is able to move from one place to another in battle. |
 | **Priority** | Very high |
 
 | ID : CM-05 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 14  | **Originator:** Nathan |
-| **Description:** | A unit is able to move **AT MOST TWO TILES** during their turn. |
-| **Rationale** | On each unit’s turn, the unit is allowed to move around the battlefield. |
-| **Fit Criterion** | A unit is able to move from one place to another in battle. |
+| **Description:** | A unit will be able to target an enemy unit. |
+| **Rationale** | A unit needs the capability to target an enemy unit or ally unit when performing an action. |
+| **Fit Criterion** | A unit is able to select another unit after selecting an action. |
 | **Priority** | Very high |
 
 | ID : CM-06 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 15 | **Originator:** Nathan |
 | **Description:** | A God unit will be able to select from a list of abilities or actions on their turn. |
-| **Rationale** | Along with the standard unit actions, gods will have special abilities that they can choose from during their turn. |
+| **Rationale** | Along with the standard unit actions, gods will have special abilities that they can choose from during their turn. This allows the God units to stand out, not only visually (which is covered below) but functionally too. |
 | **Fit Criterion** | The player will be able to use an ability or action in combat. |
 | **Priority** | Very high |
 
 | ID : CM-07 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 15  | **Originator:** Nathan |
-| **Description:** | A players god unit will generate faith for each turn in combat. |
-| **Rationale** | The faith resource will be used to designate which ability to use in combat with each ability having different faith costs for use.  |
+| **Description:** | A player’s God unit will generate faith for each turn in combat. |
+| **Rationale** | Godly abilities require a varying amount of faith to use. |
 | **Fit Criterion** | A player will be able to generate faith in turn and spend the faith resource to use an ability in combat. |
 | **Priority** | Very high |
 
 | ID : CM-08 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 14  | **Originator:** Nathan |
-| **Description:** | A player will be able to group their worshippers into 1-10 group units at the start of each battle.  |
-| **Rationale** | To ensure the combat is not too complicated, each player will group their worshippers into 1-10 groups which will be more powerful based on the number of units each group is made of. Each group will be controlled as a single unit. |
-| **Fit Criterion** | The player is able to create group of units at the start of the battle with the sum total of all groups being equal to the player’s current worshipper count. |
+| **Description:** | A player will be able to group their worshippers into 1-5 units at the start of each battle. |
+| **Rationale** | Each player can group their worshippers into 1-5 units. A unit’s attack strength depends on its number of worshippers. |
+| **Fit Criterion** | The player is able to create units of groups of worshippers at the start of the battle with the sum total being equal to a certain percentage of the player’s total worshipper count. |
 | **Priority** | Very high |
 
 | ID : CM-09 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 2, 14  | **Originator:** Zack |
-| **Description:** | The effectiveness of the worshippers in battle will be proportional to moral.  |
+| **Description:** | The effectiveness of the worshippers in battle will be proportional to the player’s morale.  |
 | **Rationale** | This creates a reward for being a good God to their worshippers by having appropriate housing for the amount of worshippers you have. |
-| **Fit Criterion** | Moral effects the player’s army's strength. |
+| **Fit Criterion** | Morale affects the player’s army's strength. |
 | **Priority** | Medium |
 
 | ID : CM-10 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 14, 18, 19  | **Originator:** Nathan |
-| **Description:** | Each unit will have an individual attack and health stat which is determined by the upgrades defined in the management mode. If a unit has no health, they will be considered dead.  |
-| **Rationale** | Each unit will have an attack stat to determine the damage performed by an attacking action, and a health stat to determine whether they are alive or dead. |
-| **Fit Criterion** | A unit will have a visible health and attack stat. |
+| **Description:** | Each unit will have an individual attack strength which is boosted by the upgrades defined in management mode. |
+| **Rationale** | Each unit will have an attack stat to determine the damage performed by an attacking action. |
+| **Fit Criterion** | A unit has an attack strength stat. |
 | **Priority** | Very high |
 
 | ID : CM-11 | Type : Functional |
@@ -586,26 +586,43 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | ID : CM-12 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 19  | **Originator:** Nathan |
-| **Description:** | A player’s unit will be able to die in battle. |
-| **Rationale** | If the player’s unit drop below 0 health points, they will be considered dead. If the player’s god unit has no more hit points, the player will be reset to a their last save. |
-| **Fit Criterion** | If a unit runs out of health poins, it will die. If a player’s god unit runs out of health points, the player will be reset to their last save. |
+| **Description:** | A unit will be able to die in battle. |
+| **Rationale** | When a unit’s hit points drop to 0, they will be considered dead. If the a god unit has no more hit points, the opposing side wins. |
+| **Fit Criterion** | If a unit runs out of health poins, it will die. If a god unit runs out of health points, the opposing side wins. |
 | **Priority** | Very high |
 
 | ID : CM-13 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 17  | **Originator:** Nathan |
 | **Description:** | The player will have the option to surrender on their turn. |
-| **Rationale** | If the player wishes not to die, they may retreat in battle but will have the worshipper moral lowered.  |
+| **Rationale** | If the player wishes not to die, they may retreat in battle but will have their worshipper morale lowered as a penalty.  |
 | **Fit Criterion** | The player will always have the option to surrender during their turn. |
 | **Priority** | Very high |
 
 | ID : CM-14 | Type : Functional |
 | :----: | ---------------- |
 | **Related PUC:** 19  | **Originator:** Nathan |
-| **Description:** | If a worshipper unit dies, a worshipper will be deducted from the total worshiper count of the player. |
-| **Rationale** | Whether the player wins in combat or retreats, the total worshipper count of the player will be reduced based on the total number of worshipper units killed in combat. This provides a consequence to retreating.  |
+| **Description:** | If a worshipper unit dies, the worshippers assigned to that unit will be deducted from the total worshipper count of the player. |
+| **Rationale** | Whether the player wins in combat or retreats, the total worshipper count of the player will be reduced based on the total number of worshippers killed in combat. This provides a consequence to retreating and performing poorly in battle. |
 | **Fit Criterion** | The worshipper count outside of combat mode will be changed as units die in combat mode |
 | **Priority** | Very high |
+
+
+| ID : CM-15 | Type : Functional |
+| :----: | ---------------- |
+| **Related PUC:** 16  | **Originator:** Sully/Harri |
+| **Description:** | The player can end all of their units’ turns with one button. |
+| **Rationale** | If the player wants to wait for the enemy units to come to them, for example, it is convenient to have a button to end all of their units’ turn. |
+| **Fit Criterion** | There is a button that ends all units turns when pressed. |
+| **Priority** | Medium |
+
+| ID : CM-16 | Type : Functional |
+| :----: | ---------------- |
+| **Related PUC:** 16  | **Originator:** Sully/Harri |
+| **Description:** | If a unit cannot perform an action after moving, their turn will automatically end. |
+| **Rationale** | Automatically ending a unit’s turn that cannot act will improve the pace of the game.. |
+| **Fit Criterion** | When a unit has moved and cannot act, their turn ends. |
+| **Priority** | Medium |
 
 
 ### Menus and other Systems
@@ -704,6 +721,14 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | **Fit Criterion** | Each god is unique. |
 | **Priority** | High |
 
+| ID : SR-5 | Type : Non-Functional (Style) |
+| :----: | ---------------- |
+| **Related PUC:** N/A  | **Originator:** Slu/Hri |
+| **Description:** | In both management and combat mode, each god will have a unique layout and style to match the god’s theme. |
+| **Rationale** | Fighting each god should feel different. Different maps facilitate this. |
+| **Fit Criterion** | Each god has a unique set of maps that the player fights them on. |
+| **Priority** | Medium |
+
 ### Requisite Assets
 
 #### Audio
@@ -759,9 +784,31 @@ The in-combat gameplay mode (or simply, combat mode) pits two gods and their wor
 | **Fit Criterion** | The player cringed. |
 | **Priority** | **Very** High |
 
+| ID : UP-2 | Type : Non-Functional (Understandability and Politeness) |
+| :----: | ---------------- |
+| **Related PUC:** N/A | **Originator:** Slu/Hri |
+| **Description:** | Players will be warned at the beginning of the game that violence will occur. |
+| **Rationale** | Players should not be surprised that a key component to progression is violence.|
+| **Fit Criterion** | A warning of violence exists. |
+| **Priority** | Low |
+
 ### Accessibility Requirements
 
-There are no known accessibility requirements as of writing this document.
+| ID : AC-1 | Type : Non-Functional (Accessibility) |
+| :----: | ---------------- |
+| **Related PUC:** N/A | **Originator:** Slu/Hri |
+| **Description:** | The game will not have any flashing visuals to avoid triggering epilepsy.  |
+| **Rationale** | We want to make the game playable to as many people as possible. |
+| **Fit Criterion** | There aren’t any flashing visuals. |
+| **Priority** | High |
+
+| ID : AC-2 | Type : Non-Functional (Accessibility) |
+| :----: | ---------------- |
+| **Related PUC:** N/A | **Originator:** Slu/Hri |
+| **Description:** | Assets will have high colour contrast to help mitigate troubles with colour blindness. |
+| **Rationale** | We want to make the game playable to as many people as possible. |
+| **Fit Criterion** | Players will not have trouble differentiating between different objects. |
+| **Priority** | Medium |
 
 ## Performance Requirements
 
@@ -802,11 +849,23 @@ There are no known accessibility requirements as of writing this document.
 
 ### Reliability and Availability Requirements
 
-There are no reliability or availability requirements as of the writing of this document.
+| ID : RAR-1 | Type : Non-functional Requirements (Reliability and Availability) |
+| :----: | ---------------- |
+| **Related PUC:** N/A | **Originator:** Slu/Hai |
+| **Description:** | The game should very rarely crash (if ever). |
+| **Rationale** | Game crashing = bad. |
+| **Fit Criterion** | The game does not crash frequently on multiple systems. |
+| **Priority** | Very High |
 
 ### Robustness or Fault Tolerance Requirements
 
-There are no robustness or fault tolerance requirements as of the writing of this document.
+| ID : RFTR-1 | Type : Non-functional Requirements (Robustness or Fault Tolerance) |
+| :----: | ---------------- |
+| **Related PUC:** 9 | **Originator:** Sully/Harri |
+| **Description:** | In the event of a crash, save files will not be corrupted. |
+| **Rationale** | Since there are no automatic save checkpoints, save files should not be affected in the event of a crash. |
+| **Fit Criterion** | The player will be able to load from their most recent save file. |
+| **Priority** | Very High |
 
 ### Capacity Requirements
 
@@ -839,10 +898,10 @@ This project does not have any scalability and extensibility requirements concer
 | ID : RR-1 | Type : Non-functional Requirements (Release) |
 | :----: | ---------------- |
 | **Related PUC:**  N/A | **Originator:** Elijah |
-| **Description:** | The game will be designed using Unity and will be made to run on Windows 10 OS. |
-| **Rationale** | This was defined by Dr. Carette as part of the constraints for the project and therefore the release will follow this requirements.|
-| **Fit Criterion** | The game will successfully run on Windows 10 OS. |
-| **Priority** | High |
+| **Description:** | The game will be designed using Unity and will be made to run on Windows 10 and Mac OS. |
+| **Rationale** | We have decided as a group that we are only developing for Windows 10 and Mac OS because that is what is easily available to us. |
+| **Fit Criterion** | The game will successfully run on Windows 10 and Mac OS. |
+| **Priority** | Very High |
 
 ### Expected Physical Environment
 
@@ -860,11 +919,17 @@ There are no expected supportability requirements for this project.
 
 ### Adaptability Requirements
 
-There are no expected adaptability requirements as this project only needs to be able to run on the system it was designed for.
+There are no expected adaptability requirements for this project.
 
 ## Security Requirements
 
-There are no security requirements in regards to this project.
+| ID : SR-1 | Type : Non-functional Requirements (Security) |
+| :----: | ---------------- |
+| **Related PUC:**  N/A | **Originator:** Sully/Hri |
+| **Description:** | No personal details will be asked of the player. |
+| **Rationale** | We don’t need any details about the player for them to play the game. |
+| **Fit Criterion** | No personal details are asked for. |
+| **Priority** | Low |
 
 ## Cultural Requirements
 
@@ -916,15 +981,37 @@ There are no security requirements in regards to this project.
 
 ## Project Schedule
 
-| Deliverable | Due Date |
-| :----: | :----------------: |
-| First Demo | October 23 2018 |
-| V&V | October 30 2018 |
-| Art & Design | November 6 2018 |
-| Revision 0 | December 5 2018 |
-| Revision 1 | April 5 2018 |
+**Week of** | **Mode** | **What do?**
+--- | --- | ---
+Jan 28 | All | Test plan deliverable, Organize issues
+. | CM |
+. | MM |
+Feb 4 | All | Address issues concerning currently broken features, Clean up code, Group code review, Refactor, Conventions, Create generic tooltip/information box/confirmation box, Detailed UI design for Main Menu (sound included)
+. | CM | Fix looping of music, Lock camera to the map, Add a skybox, Implement end-all units’ turn, Move all of UI into canvas space
+. | MM |
+Feb 11 | All | Next deliverable, Detailed UI design for Options Menu (Includes Hotkeys), Detailed sound design for Options Menu (feedback mostly)
+. | CM | Implement Gods going into battle, Implement auto-ending of a unit’s turn, Implement Surrender and its associated calculations, Rebalance unit movement and map size
+. | MM | Implement Blacksmith and worshipper upgrades, Implement different map textures for different gods
+Feb 18 | All |  
+. | CM | Unit selection/distribution before a battle, Finish the skeleton for Godly abilities
+. | MM | Implement controlling god, god stats, and hidden treasures, Add audio/visual feedback for HUD, Improve HUD design, Add animations to Movable gods
+Feb 25 | All |
+. | CM | Create a different kind of map for each God, Add models, Add sounds
+. | MM | Implement Fog of War, Detailed UI design for Tier Rewards
+March 4 | All | Implement New Game Tutorial, Implement Tutorial Glossary
+. | CM | Add tooltips to everything
+. | MM |
+March 11 | All | Add any missing models, Add any missing sound effects
+. | CM | Add pre-combat conversations, Make UI visually consistent with the rest of the UI, All the puns (!!!)
+. | MM | Add animations to buildings (placement, movement, upgrade), Add animations to being challenged, Add animations to Tier rewards/blacksmith, Add animation to victory/defeat/game over/game complete
+March 18 | All | Catch up. Extra time in case you fell behind.
+. | CM |
+. | MM |
+March 25 | All | Catch up. Extra time in case you fell behind. FINISH NOW.
+. | CM |
+. | MM |
 
-Dates after the First Demo are tentative or unknown.
+
 
 ## Risks
 
@@ -943,13 +1030,11 @@ Due to McMaster owning creative rights to this project, there needs to exist som
 
 ### Training Requirements
 
-There are no training requirements for this project as it is affiliated with commonly used forms of computer interaction such as the keyboard and mouse. It is assumed, due to the target audience’s age and capabilities, that each user will have a basic understanding of how to use the necessary features.
+Tutorials for all aspects of the game will be implemented towards the end when all core mechanics and assets are very close to their final form. In addition to the tutorials, many actions or buildings, for example, will have tooltips to remind players of their uses in case they forgot since the tutorial.
 
 ## Waiting Room
 
 Specific assets for each worshipper unit. Each unit should be, ideally, distinctive and unique. You should be able to immediately recognize a different unit however it has been put into the waiting room for now until the group finds they have an appropriate amount of time to devote to unique assets.
-
-The ability to save the game.
 
 ## Ideas for Solutions
 
@@ -958,5 +1043,6 @@ The ability to save the game.
 
 ***
 The requirements document has taken into account the sales demo feedback.
+
 
 

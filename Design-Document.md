@@ -1,4 +1,4 @@
-UnderGods Design Document (Rev 0)
+# Design Document (Rev 0)
 
 Prepared by: The Mushroom Gods
 

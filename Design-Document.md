@@ -118,10 +118,10 @@ Tooltips are planned to be spread all throughout the game to give players helpfu
 
 ## Customization 
 ### 8.1 - What options will the player have to make each play through “their own”?
-####Management Mode
+#### Management Mode
 The player can decide what buildings are placed where and how many of each building they construct. This allows the player to alter their play style by quite a bit depending on what they decide to build. The player can also choose to place buildings in a way that is aesthetically pleasing.
 
-####Combat Mode
+#### Combat Mode
 Before battle, the player can choose how many units they want to divide their worshippers into and what proportion go into each. This allows the player to decide how they want to approach battle, giving the player more agency.
 
 ### 8.2 - How will each enemy stand out? 
@@ -138,13 +138,13 @@ The player can create a save state of their game at any point within Management 
 The player may return to a previously saved game by choosing the save state they wish to load through the Main Menu game state. Each save state is distinguishable by a few elements of identifying information such as the god’s name, the timestamp of the save, the current tier of the game state, the name of the player’s god avatar, and the type of god.
 ## Movement
 ### 10.1 - Within each game mode, how can players move or interact with their character(s)? What limitations are there to these movements?
-####Management Mode
+#### Management Mode
 In management mode, the player will be able to move their god around to explore new territory around the map. Much like the camera, the player will be limited to moving their character within their current tier. Other than that, all movement within management will occur through the player’s control of the camera.
-####Combat Mode
+#### Combat Mode
 In Combat Mode, all character interaction is done by clicking on unts. This brings up a menu with various choices, including move and attack. When either is selected, tiles are highlight where that action is possible. The player can then click on those tiles to execute that action.
 
 ### 10.2 - What will be the purpose of these movements (in each mode)?
-####Management Mode
+#### Management Mode
 The purpose of this character movement in management mode is to allow the player to explore unexplored territory and learn more about the opposing gods and their current power. It is yet undetermined how the camera and this player movement will coincide but likely the camera will follow the god character whenever they are moved but also will be able to move separately of the god to enable the player to see the greater majority of the map (that they have explored).
-####Combat Mode 
+#### Combat Mode 
 The purpose of moving units in Combat Mode is to position units in such way that they might attack the opposing god’s units so that the player can win combat. If these movements were not possible, it would be impossible for the game to progress.

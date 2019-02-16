@@ -69,6 +69,8 @@ To further elaborate, overall each menus functionality and look will be consiste
 ### 4.1 - How will the game stand out when it comes to its aesthetics?
 Our game will utilize a retro inspired 3D medieval design, with unique models for every God and their units. This allows gods and their worshippers to be visually different and interesting and makes it clear to the player which units are theirs and which unit belong to the opposing God. For example, enjoy this image of the Goddess of Water.
 
+![alt text](https://github.com/NathanCoit/4GP6Capstone/blob/master/Notes/CombatModeWaterGod.PNG "God of Water")
+
 
 ### 4.2 - What assets are being used for the characters or buildings? Why?
 We are making our own assets for both characters and buildings to make our game unique and visually consistent. The main reason for creating our own characters is due to the fact it would be extremely difficult to find online assets for majority of our gods and worshippers. For example we would have a tough time locating a God of Forks model or a worshipper to the God of Ducks. We have also created our own distinct weapons and texturized them to correspond to specific Gods.
@@ -142,6 +144,8 @@ The player may return to a previously saved game by choosing the save state they
 In management mode, the player will be able to move their god around to explore new territory around the map. Much like the camera, the player will be limited to moving their character within their current tier. Other than that, all movement within management will occur through the player’s control of the camera.
 #### Combat Mode
 In Combat Mode, all character interaction is done by clicking on unts. This brings up a menu with various choices, including move and attack. When either is selected, tiles are highlight where that action is possible. The player can then click on those tiles to execute that action.
+
+![alt text](https://github.com/NathanCoit/4GP6Capstone/blob/master/Notes/combatmodeMovement.PNG "Combat Mode Movement")
 
 ### 10.2 - What will be the purpose of these movements (in each mode)?
 #### Management Mode
